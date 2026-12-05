@@ -1,0 +1,3 @@
+{"cmd": "start", "screen": "01_home", "t": "20:50:55"}
+{"cmd": "tap", "label": "Add food", "frm": "01_home", "to": "04_addfood", "result": "Now showing", "t": "20:50:55"}
+{"cmd": "tap", "label": "Add to my food", "frm": "04_addfood", "to": "01d_added", "result": "Now showing", "t": "20:51:02"}

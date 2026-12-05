@@ -1,0 +1,170 @@
+[
+ {
+  "participant_label": "P1 - student, shared flat (simulated)",
+  "summary": "On Monday evening P1 got home around 19:30 tired, cooked a familiar bolognese from mince, onion and cupboard pasta in about 35 minutes (10 of them waiting for a flatmate to free the two good hob rings), and did not look up a recipe. Food was thrown away mainly because P1 skipped cooking on late-lecture days (toast, shared pizza) and the spinach and pepper went off, not because P1 did not know what to cook with them; P1 also lost track of what was hers in a shared fridge.",
+  "notes": [
+   {
+    "quote": "I didn't really forget about it. I knew it was there, I just didn't get round to using it.",
+    "observation": "P1 knew P1 had the spinach in the fridge on Tuesday to Thursday, but ate toast on Tuesday and shared a pizza on Wednesday, and binned the slimy spinach on Thursday.",
+    "interpretation": "Hypothesis: the spinach was wasted because of skipped cooking evenings, not because P1 lacked an idea or forgot it was there.",
+    "assumption": "A1 contradicts"
+   },
+   {
+    "quote": "I had ingredients but not a plan.",
+    "observation": "On Wednesday P1 looked in the fridge, saw spinach, peppers, eggs and rice, did not decide on a meal, and accepted a flatmate's offer to split a pizza for about 8 pounds.",
+    "interpretation": "Hypothesis: lacking a meal idea can tip their toward ordering food on busy evenings, which then causes later waste, so A1 holds in some cases.",
+    "assumption": "A1 supports"
+   },
+   {
+    "quote": "If I'd had to look up a recipe I probably would have given up and had cereal or something.",
+    "observation": "On Monday P1 made bolognese from memory with mince, onion, cheese, a tin of tomatoes and cupboard pasta, and did not look anything up.",
+    "interpretation": "Hypothesis: P1 cooks only dishes P1 already knows when tired, so an app that adds a recipe lookup step may be skipped on weeknights.",
+    "assumption": "-"
+   },
+   {
+    "quote": "I stopped updating it after about two days.",
+    "observation": "P1 once kept a phone note listing their cupboard contents and stopped updating it after about two days; P1 now only looks in the fridge or tries to remember.",
+    "interpretation": "Hypothesis: P1 is unlikely to keep entering groceries by hand over time, unless entry is very quick.",
+    "assumption": "A3 contradicts"
+   },
+   {
+    "quote": "In my head I wanted to be eating within half an hour, max. If something says 45 minutes I just won't do it.",
+    "observation": "On Monday P1 wanted to eat within 30 minutes, and the cooking took about 35 minutes including a 10-minute wait for the shared hob.",
+    "interpretation": "Hypothesis: a roughly 30-minute limit is real for their, and the shared hob affects the actual time.",
+    "assumption": "A4 supports"
+   },
+   {
+    "quote": "If I get home before six I'll cook, nearly always. After eight, it's like fifty-fifty.",
+    "observation": "P1 cooks for one 3 to 4 times a week and orders delivery or shares an order 1 to 2 times a week, more often on late-uni days or around deadlines.",
+    "interpretation": "Hypothesis: P1 cooks several times a week but not on late days, so the kitchen is available but is used less on exactly the evenings food is at risk.",
+    "assumption": "A2 supports"
+   }
+  ]
+ },
+ {
+  "participant_label": "P2 - office worker, lives with shift-working partner (simulated)",
+  "summary": "On Monday evening P2 got home around six and made a quick mince chilli in about half an hour, using one pan and the microwave, and skipped a squash that needed 45 minutes in the oven. On Sunday P2 binned slimy spinach P2 forgets in the drawer every week and chicken thighs bought for a Wednesday tray bake, because their partner's late shift changed plans and P2 then ate toast, leftovers, and a Thai takeaway on Thursday.",
+  "notes": [
+   {
+    "quote": "I stood in the kitchen with my coat still on, looking in the fridge. We'd just done the shop, so there was stuff.",
+    "observation": "On Monday P2 got home about six, looked in the fridge, saw mince needing use, and made a chilli with the onions P2 already had.",
+    "interpretation": "Hypothesis: P2 chose the dish by scanning what was close to expiry, so suggestions built from items about to go off could match how P2 already decides.",
+    "assumption": "A2 supports"
+   },
+   {
+    "quote": "the spinach is every week. I buy a big bag because I think I'll have it with things, and I use a handful, and then I forget it's in the drawer",
+    "observation": "P2 used a handful of spinach each week, left the rest in the bottom drawer, and binned it slimy on Sunday.",
+    "interpretation": "Hypothesis: spinach is lost to being forgotten, not to a lack of ideas, so an expiry reminder would matter more than recipe suggestions for this food.",
+    "assumption": "A1 contradicts"
+   },
+   {
+    "quote": "Wednesday my partner texted around four saying they'd been asked to stay on, wouldn't be home till ten. And I just... didn't want to do a whole tray bake for myself.",
+    "observation": "On Wednesday P2 skipped the planned chicken tray bake after their partner said they would be home late, and ate toast and eggs; the chicken was binned on Sunday.",
+    "interpretation": "Hypothesis: the chicken was wasted because the plan changed, not because P2 lacked a recipe, so the app needs to re-plan when household circumstances shift.",
+    "assumption": "A1 contradicts"
+   },
+   {
+    "quote": "I'd say I wanted something done in half an hour, max.",
+    "observation": "On Monday P2 picked a chilli over roasting a squash because the squash needed at least 45 minutes in the oven; the squash is still in the drawer.",
+    "interpretation": "Hypothesis: a 30-minute limit on weeknights is real for their and P2 rules out slower dishes, so recipes over that length would be skipped.",
+    "assumption": "A4 supports"
+   },
+   {
+    "quote": "I stood with the fridge door open and typed things like 'milk, eggs, onions?' with a question mark",
+    "observation": "On Sunday P2 typed a shopping list into their notes app from the open fridge, left onions as a guess, bought onions, and found four already at home.",
+    "interpretation": "Hypothesis: P2 will spend about five minutes once a week on a list but not keep a running record, so entering groceries is acceptable only as a short, infrequent step.",
+    "assumption": "A3 contradicts"
+   },
+   {
+    "quote": "I couldn't think of anything quick off the top of my head, so we ordered Thai.",
+    "observation": "Last Thursday P2 came home around seven and their partner already had a delivery app open; P2 could not think of a quick meal and they ordered Thai for about twenty-five pounds, with the chicken still in the fridge.",
+    "interpretation": "Hypothesis: with no quick idea in hand when a takeaway basket is already open, P2 gives up on cooking, so a fast suggestion shown at that moment could change the outcome.",
+    "assumption": "A1 supports"
+   }
+  ]
+ },
+ {
+  "participant_label": "P3 - 71, retired, lives alone, shops on foot (simulated)",
+  "summary": "On Monday evening P3 was tired after a morning at the health centre and pharmacy, so P3 made a 25-minute red lentil soup in one pot from ingredients P3 always keeps. The previous week P3 binned most of a big, cheap bunch of market spinach that sat unseen in the bottom fridge drawer after a neighbour's soup covered their Monday and Tuesday meals.",
+  "notes": [
+   {
+    "quote": "By Thursday, when I opened the drawer, half of it had gone slimy and dark.",
+    "observation": "P3 bought a large bunch of spinach on Saturday intending to cook it on Monday, ate soup from a neighbour's daughter on Monday and Tuesday, and found it spoiled on Thursday, saving only a handful for an omelette.",
+    "interpretation": "Hypothesis: P3 already had a plan for the spinach, so the waste came from forgetting it, not from lacking an idea of what to cook.",
+    "assumption": "A1 contradicts"
+   },
+   {
+    "quote": "Out of sight, out of mind. If it had been on the shelf at eye level I'd have remembered.",
+    "observation": "P3 kept the spinach wrapped in newspaper in the bottom drawer, which P3 cannot see into without bending down.",
+    "interpretation": "Hypothesis: visibility of what is about to spoil matters more than recipe suggestions, so a prompt about expiring food could help their more than meal ideas.",
+    "assumption": "A1 contradicts"
+   },
+   {
+    "quote": "it asks for so many things, address, card, choose this, choose that.",
+    "observation": "P3 has never ordered through a food app, said the app their son installed asked for too many inputs, and said P3 does not trust giving card details to the phone.",
+    "interpretation": "Hypothesis: P3 would likely abandon any flow with many entry steps, so long manual item-by-item entry would put their off.",
+    "assumption": "A3 contradicts"
+   },
+   {
+    "quote": "Time, I have plenty of time, I'm retired. Energy is the thing.",
+    "observation": "On Monday P3 chose lentil soup, which took about 25 minutes and mostly cooked itself, because their legs were tired after the blood test and pharmacy walk and P3 did not want to stand at the hob for an hour.",
+    "interpretation": "Hypothesis: for their, effort and tiredness limit weeknight cooking more than the clock does, so a time filter alone misses the real constraint.",
+    "assumption": "A4 partly supports"
+   },
+   {
+    "quote": "Yesterday. Monday. I made red lentil soup and had it with bread.",
+    "observation": "P3 cooked on Monday using one pot on the small ring and a hand blender, and did not use the oven; two weeks earlier P3 ate crackers, cheese and olives on a rainy Thursday when P3 had a cold.",
+    "interpretation": "Hypothesis: P3 cooks most weekdays with a small set of equipment and skips cooking only when ill or the weather is bad.",
+    "assumption": "A2 supports"
+   },
+   {
+    "quote": "I don't, really, that's the trouble. Sometimes I write the day on the paper with a pen, but not always.",
+    "observation": "P3 bought minced meat on Tuesday, left it in the fridge until Friday, then smelled it, found it slightly grey, and cooked it thoroughly in a tomato sauce while worrying about it.",
+    "interpretation": "Hypothesis: not knowing when an item was bought causes their waste and worry, a need the app might meet by recording purchase dates automatically.",
+    "assumption": "-"
+   }
+  ]
+ },
+ {
+  "participant_label": "P4 - design studio worker, shared galley kitchen with partner (simulated)",
+  "summary": "On Monday the participant got home around 8:45 pm tired and with zero energy, so P4 made a one-pan fried rice from the mushrooms, courgette and Sunday rice instead of ordering. Food was thrown away the previous Thursday because the chard and salad P4 bought on Saturday were pushed to the back of the drawer after a rescue-app bag and a late deadline took over the week.",
+  "notes": [
+   {
+    "quote": "I think if it was under fifteen minutes of actual effort I'd do it, more than that, no.",
+    "observation": "On Monday P4 got home around quarter to eight, tired, and used one frying pan and the microwave instead of the oven.",
+    "interpretation": "Hypothesis: On weeknights P4 limits cooking by effort and number of pans, not by total clock time, so a 30-minute cap may not capture their limit.",
+    "assumption": "A4 contradicts"
+   },
+   {
+    "quote": "I put the yoghurts in front of it.",
+    "observation": "P4 bought chard at the Saturday market, ate rescue-bag food on Sunday and Monday, and found the chard slimy at the back of the drawer on Thursday.",
+    "interpretation": "Hypothesis: The chard was forgotten because it was out of sight and other food took priority, not because P4 lacked an idea of what to cook.",
+    "assumption": "A1 contradicts"
+   },
+   {
+    "quote": "I think when I can't picture the meal quickly, I give up.",
+    "observation": "On Friday P4 and their partner had potatoes and some veg at home but could not think of a good meal, so they ordered food.",
+    "interpretation": "Hypothesis: Not being able to picture a meal quickly does push their towards ordering, so meal suggestions could help in some evenings.",
+    "assumption": "A1 supports"
+   },
+   {
+    "quote": "I'm good with apps, I just don't have the patience to type in every carrot.",
+    "observation": "P4 tried a fridge whiteboard that lasted about two weeks, and now takes a photo of the fridge before shopping instead of logging items.",
+    "interpretation": "Hypothesis: Even a confident app user drops manual inventory entry quickly, so a typing-based pantry list is likely to be abandoned.",
+    "assumption": "A3 contradicts"
+   },
+   {
+    "quote": "Some weeks I cook four nights, some weeks it's like one and the rest is... improvisation.",
+    "observation": "P4 said cooking depends on who gets home first and that their partner sometimes works shifts.",
+    "interpretation": "Hypothesis: Their cooking frequency varies a lot week to week, so the app cannot assume several planned cooking nights.",
+    "assumption": "A2 contradicts"
+   },
+   {
+    "quote": "Saturday me is really optimistic, buys beautiful leeks and chard and plans these meals. Tuesday me wants something in fifteen minutes with one pan.",
+    "observation": "P4 bought leeks and chard on Saturday, then on Tuesday had pasta with pesto after a late deadline, and on Monday left the leeks unused.",
+    "interpretation": "Hypothesis: Waste comes from a mismatch between ambitious shopping and low weeknight energy rather than from not knowing recipes.",
+    "assumption": "A1 contradicts"
+   }
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+{"cmd": "start", "screen": "01_home", "t": "20:16:45"}
+{"cmd": "tap", "label": "Microwave + pan v", "frm": "01_home", "to": "01c_time_equipment", "result": "Now showing", "t": "20:16:45"}
+{"cmd": "tap", "label": "Microwave", "frm": "01c_time_equipment", "to": "01c_time_equipment", "result": "Nothing happens. (The screen stays the same.)", "t": "20:16:50"}
+{"cmd": "tap", "label": "✓ Microwave", "frm": "01c_time_equipment", "to": "01c_time_equipment", "result": "Nothing happens. (The screen stays the same.)", "t": "20:16:53"}
+{"cmd": "tap", "label": "Show meals (3)", "frm": "01c_time_equipment", "to": "02_meals", "result": "Now showing", "t": "20:16:58"}
+{"cmd": "tap", "label": "Spinach & yogurt pasta", "frm": "02_meals", "to": "03_recipe", "result": "Now showing", "t": "20:17:03"}
+{"cmd": "tap", "label": "Start cooking", "frm": "03_recipe", "to": "03c_cooking", "result": "Now showing", "t": "20:17:09"}
+{"cmd": "tap", "label": "I have finished cooking", "frm": "03c_cooking", "to": "05_done", "result": "Now showing", "t": "20:17:19"}
+{"cmd": "tap", "label": "No leftovers", "frm": "05_done", "to": "01a_after", "result": "Now showing", "t": "20:17:29"}

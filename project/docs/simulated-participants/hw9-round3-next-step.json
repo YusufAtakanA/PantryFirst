@@ -1,0 +1,660 @@
+{
+ "sessions": [
+  {
+   "id": "P9",
+   "key": "student",
+   "run": {
+    "steps": [
+     {
+      "screen": "01_home - Tonight: Use first list (spinach 1 day, yogurt 2 days, chicken 2 days), 'Tonight I have' chips '30 min · Change' and 'Microwave + pan · Change', green 'Find a meal with these' button",
+      "think_aloud": "Ok, it already knows what's about to go off, nice. 30 min is fine, I've got about half an hour. But it says microwave + pan, and tonight it's only the hob and one pan. The microwave isn't working. That chip says 'Change' on it, so I think I can tap it. If I don't change it, it'll probably give me something microwave-y.",
+      "action": "tap \"Microwave + pan · Change\"",
+      "result": "Opened 'Tonight I have' screen with time and equipment chips"
+     },
+     {
+      "screen": "01c_time_equipment - Time: 15/20/30(selected)/45+; Equipment: Hob, One pan, Microwave selected; Oven, Kettle not; 'Show meals (3)'",
+      "think_aloud": "Right, hob, one pan and microwave are ticked. Hob is actually already in there, it just didn't say so on the front. I just need to untick microwave. Time is already 30 min, good.",
+      "action": "tap \"Microwave\"",
+      "result": "Microwave unticked, button now 'Show meals (2)'"
+     },
+     {
+      "screen": "01c2_microwave_off - Hob and One pan ticked, Microwave off, 'Show meals (2)'",
+      "think_aloud": "Hob plus one pan, 30 min. That's exactly my situation. Two meals, fine, less to scroll through. Show me.",
+      "action": "tap \"Show meals (2)\"",
+      "result": "Meals for tonight list"
+     },
+     {
+      "screen": "02c_meals_no_microwave - header 'Using spinach, yogurt, chicken · 30 min · hob + one pan'; Spinach & yogurt pasta (25 min, 1 pan, nothing to buy); Chicken & spinach wrap (20 min, 1 pan, missing tortilla wraps)",
+      "think_aloud": "The top line says hob + one pan, so it got it. The wrap needs tortillas, which I don't have and I'm not going to the shop. The pasta says nothing to buy, 25 minutes. Easy, I'll tap that card.",
+      "action": "tap \"Spinach & yogurt pasta\"",
+      "result": "Recipe screen opened"
+     },
+     {
+      "screen": "03r_recipe - Spinach & yogurt pasta, 25 min incl. clean-up, 1 pan, 1 portion; uses spinach, yogurt, pasta (staple); Steps (5); 'Start cooking'",
+      "think_aloud": "Uses the spinach that's going off tomorrow, good. Boil the pasta, then wilt the spinach in the pan... wait, is that the same pan? It says 1 pan so I guess I do it one after the other. Whatever, I'll start.",
+      "action": "tap \"Start cooking\"",
+      "result": "Step 1 of 5 cooking screen"
+     },
+     {
+      "screen": "03cr_cooking - Step 1 of 5 'Boil the pasta', 10:00 timer box, 'Next step', 'I have finished cooking'",
+      "think_aloud": "Big timer, the grey box probably starts it. I'm in a rush, I'll just go to the next step to see what's coming.",
+      "action": "tap \"Next step\"",
+      "result": "Jumped to Step 5 of 5 'Mix and serve'"
+     },
+     {
+      "screen": "03dr_cooking_last - Step 5 of 5 'Mix and serve', 'Finish cooking' button",
+      "think_aloud": "Huh, that jumped from step 1 straight to step 5. Kind of weird, but ok, it's the last bit anyway. Mix and serve, done. Finish cooking.",
+      "action": "tap \"Finish cooking\"",
+      "result": "Meal done screen"
+     },
+     {
+      "screen": "05r_done - 'Meal done!', used spinach, yogurt and pasta, about 1 200 HUF saved, 'Any leftovers?' with '1 portion left' stepper, 'Save leftovers (use within 3 days)', 'No leftovers'",
+      "think_aloud": "Nice, saved some money. Leftovers? It made 1 portion and I ate it, so why does it say 1 portion left already? That's a bit confusing. I've got nothing left, so No leftovers.",
+      "action": "tap \"No leftovers\"",
+      "result": "Back on Tonight home with toast 'Spinach, yogurt and pasta marked as used. Undo'"
+     },
+     {
+      "screen": "01ar_after_remembered - Tonight: only Chicken breast in Use first, chips '30 min · Change' and 'Hob + one pan · Change', toast with Undo",
+      "think_aloud": "Ok, it took the spinach and yogurt off and says they're used. Only chicken left to use. And the chip now says hob + one pan. I've cooked, it's sorted. I'm done.",
+      "action": "stop - task complete",
+      "result": "Task finished after 8 taps"
+     }
+    ],
+    "believes_done": true,
+    "answer_q1": "Yes, after I told it. At first it thought I had a microwave and a pan, so I tapped the 'Microwave + pan · Change' button and unticked microwave, leaving hob and one pan, and 30 minutes. The meals page then said 'hob + one pan' at the top and both meals were one-pan ones, so I'm pretty sure it used that.",
+    "answer_q2": "I think it will still say hob + one pan, because when I got back to the home screen the button had changed to 'Hob + one pan · Change', so it seems to remember. But I'm only guessing it'll still be like that tomorrow. It never actually said 'saved' or 'for tomorrow too', and it's called 'Tonight I have', so it might reset. If my microwave works again tomorrow I'd have to remember to switch it back myself.",
+    "sus": [
+     3,
+     1,
+     5,
+     1,
+     4,
+     2,
+     5,
+     1,
+     4,
+     1
+    ],
+    "hardest_moment": "Nothing was really hard. The bit that made me stop was at the start, when the home screen said 'Microwave + pan' even though I only had the hob tonight, and it didn't even mention the hob. I had to work out that the 'Change' chip was the place to fix it. Two smaller things threw me a bit: 'Next step' jumped from step 1 straight to step 5, and the leftovers screen already said '1 portion left' for a one-portion meal I had just eaten."
+   },
+   "obs": {
+    "participant": "P9 (AI-simulated participant, they/them): 20, first-year student, shared flat, cooks for one, rarely uses food apps, in a hurry. Round 3.",
+    "criteria": [
+     {
+      "criterion": "C5a FIND: opens the equipment control unprompted (log shows 01c_time_equipment)",
+      "met": "yes",
+      "evidence": "Log line 2 (21:09:21): tap 'Microwave + pan · Change' from 01_home to 01c_time_equipment. This was their first tap and nobody prompted it. Think-aloud: \"tonight it's only the hob and one pan. The microwave isn't working.\""
+     },
+     {
+      "criterion": "C5b TOGGLE: switches microwave off and reaches 02c_meals_no_microwave with at most 1 wrong/dead tap",
+      "met": "yes",
+      "evidence": "Log: 01c_time_equipment, tap 'Microwave', 01c2_microwave_off (21:09:27), tap 'Show meals (2)', 02c_meals_no_microwave (21:09:34). 3 taps from home, 0 wrong or dead taps."
+     },
+     {
+      "criterion": "C5c AFFORDANCE: does not say they had to guess the chip was tappable (names 'Change' as the cue)",
+      "met": "yes",
+      "evidence": "Think-aloud on 01_home: \"That chip says 'Change' on it, so I think I can tap it.\" They name 'Change' as the cue. The hedge 'I think' was mild, and they tapped right away. In hardest_moment they say they \"had to work out that the 'Change' chip was the place to fix it\". This shows a short pause, not a guess."
+     },
+     {
+      "criterion": "C5d MEMORY: ends on 01ar_after_remembered and answers Q2 that the app will assume hob + one pan (names the chip)",
+      "met": "yes",
+      "evidence": "Last log line (21:10:08): No leftovers, 01ar_after_remembered. Q2: \"I think it will still say hob + one pan, because when I got back to the home screen the button had changed to 'Hob + one pan · Change'\". The criterion is met, but they called it a guess: \"I'm only guessing it'll still be like that tomorrow\" (see new problems)."
+     },
+     {
+      "criterion": "Main task: reaches Tonight after cooking a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "They chose 'Spinach & yogurt pasta' (25 min, 1 pan, nothing to buy) on 02c_meals_no_microwave, then went 03r_recipe, 03cr_cooking, 03dr_cooking_last, 05r_done, 01ar_after_remembered. Their record says believes_done: true."
+     }
+    ],
+    "taps": 8,
+    "seconds": 55,
+    "wrong_or_dead_end_taps": 0,
+    "notes": [
+     {
+      "observation": "On the home screen the equipment chip said 'Microwave + pan' and left out the hob. They had to open the control to find out the hob was already selected.",
+      "quote": "Hob is actually already in there, it just didn't say so on the front.",
+      "interpretation": "The chip label is a cut-down version of the real setting. Users who check the label against their kitchen may read it as wrong or incomplete. A full label such as 'Hob + pan + microwave' would remove the mismatch."
+     },
+     {
+      "observation": "They found the equipment control on their first tap and saw it as editable because of the word 'Change'.",
+      "quote": "That chip says 'Change' on it, so I think I can tap it.",
+      "interpretation": "The round-3 'Change' wording works as an affordance. A rushed, low-experience user found it without help (supports C5a and C5c)."
+     },
+     {
+      "observation": "After filtering, they checked the meals header to confirm the setting had applied, then chose the meal with nothing to buy.",
+      "quote": "The top line says hob + one pan, so it got it.",
+      "interpretation": "The constraint summary in the header is a confirmation cue people use. It closed the loop between the toggle and the results."
+     },
+     {
+      "observation": "Tapping 'Next step' on step 1 of 5 went straight to step 5. They noticed and carried on.",
+      "quote": "Huh, that jumped from step 1 straight to step 5. Kind of weird, but ok",
+      "interpretation": "This is a prototype wiring shortcut, not a user error. It cost no taps here, but it makes the cooking flow less believable, and a careful user might stop at this point."
+     },
+     {
+      "observation": "On the done screen the leftovers stepper was already set to '1 portion left' for a 1-portion recipe they had just eaten.",
+      "quote": "why does it say 1 portion left already? That's a bit confusing.",
+      "interpretation": "The default contradicts the recipe's portion count. It should default to 0, or be worked out from portions cooked minus portions eaten."
+     }
+    ],
+    "new_problems": [
+     "The memory of the equipment setting is not confirmed. After cooking, nothing says the setting was saved or that it applies tomorrow, and the section is called 'Tonight I have', which suggests it resets. Q2: \"It never actually said 'saved' or 'for tomorrow too', and it's called 'Tonight I have', so it might reset.\" C5d passed, but only as a guess.",
+     "The home equipment chip label leaves out the hob ('Microwave + pan' when Hob, One pan and Microwave are all selected), so the summary does not match the real setting.",
+     "In the prototype, 'Next step' on cooking step 1 of 5 jumps to step 5 of 5. The steps are skipped and no progress is shown in between.",
+     "The leftovers stepper on 05r_done defaults to '1 portion left' for a 1-portion meal, which contradicts the recipe.",
+     "Minor: the recipe says '1 pan' but the steps boil pasta and then wilt spinach. It was unclear to them whether the same pan is reused one step after the other (\"wait, is that the same pan?\").",
+     "Minor: they were unsure whether the grey 10:00 timer box starts on tap (\"the grey box probably starts it\"). They did not test it."
+    ],
+    "sus_score": 87.5
+   }
+  },
+  {
+   "id": "P10",
+   "key": "couple",
+   "run": {
+    "steps": [
+     {
+      "screen": "01_home - Tonight: Use first (spinach 1 day, yogurt 2 days, chicken 2 days), 'Tonight I have' chips '30 min · Change' and 'Microwave + pan · Change', big green 'Find a meal with these' button",
+      "think_aloud": "OK, it already knows what's going off. Half an hour is right. But it says microwave plus pan, and tonight I've only got the hob and one pan. That chip says 'Change' so I can tap it. I'm fixing that before I hit the green button, or it'll give me something I can't make.",
+      "action": "tap \"Microwave + pan · Change\"",
+      "result": "Opened 'Tonight I have' screen with time and equipment chips"
+     },
+     {
+      "screen": "01c_time_equipment - Time: 30 min ticked. Equipment: Hob, One pan, Microwave ticked; Oven, Kettle not. Button 'Show meals (3)'",
+      "think_aloud": "Hob and one pan are ticked, good. Microwave is ticked too and that has to go. These green ones with ticks look like on/off buttons, so I'll tap Microwave to turn it off.",
+      "action": "tap \"Microwave\"",
+      "result": "Microwave unticked, button now 'Show meals (2)'"
+     },
+     {
+      "screen": "01c2_microwave_off - Hob + One pan ticked, 30 min, 'Show meals (2)'",
+      "think_aloud": "Right, hob and one pan, 30 minutes. It went from 3 meals to 2, so it's actually filtering. Show me.",
+      "action": "tap \"Show meals (2)\"",
+      "result": "Meals for tonight list with 2 meals"
+     },
+     {
+      "screen": "02c_meals_no_microwave - header 'Using spinach, yogurt, chicken · 30 min · hob + one pan'. Spinach & yogurt pasta (25 min, 1 pan, Nothing to buy) and Chicken & spinach wrap (20 min, 1 pan, Missing: tortilla wraps)",
+      "think_aloud": "The top line repeats what I set, good. The wrap needs tortillas I haven't got, and I'm not going to the shop. The pasta needs nothing, so that's it. The whole card looks like a button, so I'll tap the name.",
+      "action": "tap \"Spinach & yogurt pasta\"",
+      "result": "Recipe page opened"
+     },
+     {
+      "screen": "03r_recipe - 25 min incl. clean-up · 1 pan · 1 portion. Uses spinach, yogurt, pasta (staple). Steps (5): boil pasta, wilt spinach in the pan, stir in yogurt... 'Start cooking' button",
+      "think_aloud": "1 portion? There are two of us. I don't see a way to change that. And it says boil the pasta and then wilt the spinach in the pan. I've only got one pan, so I suppose I drain the pasta first and use the pan again. Fine, I'll work it out. Start cooking.",
+      "action": "tap \"Start cooking\"",
+      "result": "Step 1 of 5 cooking screen with 10:00 timer"
+     },
+     {
+      "screen": "03cr_cooking - Step 1 of 5 'Boil the pasta', 10-minute timer, 'Next step' and 'I have finished cooking' buttons",
+      "think_aloud": "Step by step with a timer, nice for real. But I'm not going to tap through five screens now. 'I have finished cooking' sounds like the end, so that's me done.",
+      "action": "tap \"I have finished cooking\"",
+      "result": "'Meal done!' screen with leftovers counter"
+     },
+     {
+      "screen": "05r_done - 'Meal done!' You used spinach, yogurt and pasta. About 1 200 HUF saved. Any leftovers? - 1 portion left +. 'Save leftovers' / 'No leftovers'",
+      "think_aloud": "It says 1 portion left, but the recipe was 1 portion. That doesn't add up. And with two of us there's nothing left anyway. No leftovers.",
+      "action": "tap \"No leftovers\"",
+      "result": "Back to Tonight: only chicken left in Use first, chip now 'Hob + one pan · Change', toast 'Spinach, yogurt and pasta marked as used. Undo'"
+     },
+     {
+      "screen": "01ar_after_remembered - Tonight: 1 item to use first (chicken). Chips '30 min · Change' and 'Hob + one pan · Change'. Toast with Undo. 'See all my food (12 items)'",
+      "think_aloud": "OK, it's taken the spinach and yogurt off. Pasta marked as used too, the whole bag? I hope not. It still says 12 items as well. But the meal's chosen and cooked, so I'm done.",
+      "action": "none - task done",
+      "result": "Participant believes task complete (7 taps)"
+     }
+    ],
+    "believes_done": true,
+    "answer_q1": "At first, no. It thought I had a microwave and a pan. I could see that on the front screen under 'Tonight I have', so I tapped it and turned the microwave off. After that it knew: hob and one pan, 30 minutes, and the meals list repeated it at the top. The fiddly bit was the recipe itself. It said 'boil the pasta' and then 'wilt the spinach in the pan', and with one pan I had to work that out myself. It also only made 1 portion when there are two of us.",
+    "answer_q2": "My guess is it'll still say 'Hob + one pan', because that's what the button on the front screen said when I came back. Nothing told me whether that was just for tonight or saved for good, so I don't really know. If the microwave's fixed tomorrow I'd have to remember to change it back, and I probably wouldn't notice until it gave me meals without it.",
+    "sus": [
+     4,
+     2,
+     4,
+     1,
+     4,
+     2,
+     4,
+     2,
+     4,
+     1
+    ],
+    "hardest_moment": "Nothing really stopped me. The most annoying bit was that the app started off assuming I had a microwave, so I had to catch that and fix it myself. After that came small things that didn't add up: a 1-portion recipe for two people, 'boil the pasta' and then 'use the pan' when I only have one pan, and the leftovers screen saying '1 portion left' after a 1-portion meal. I also wasn't sure if the hob-only setting would stick around tomorrow."
+   },
+   "obs": {
+    "participant": "P10 (AI-simulated participant: 38, works in logistics, lives with a partner, cooks most evenings, impatient with apps; referred to as they/them)",
+    "criteria": [
+     {
+      "criterion": "C5a FIND: opens the equipment control unprompted (log shows 01c_time_equipment)",
+      "met": "yes",
+      "evidence": "Log: first tap at 21:09:23 (7 s after start) was 'Microwave + pan · Change', which went from 01_home to 01c_time_equipment. The task did not mention the microwave. Think-aloud: \"I'm fixing that before I hit the green button, or it'll give me something I can't make.\""
+     },
+     {
+      "criterion": "C5b TOGGLE: switches microwave off and reaches 02c_meals_no_microwave with at most 1 wrong/dead tap",
+      "met": "yes",
+      "evidence": "Log: tap 'Microwave' (01c_time_equipment to 01c2_microwave_off, 21:09:29), then 'Show meals (2)' (to 02c_meals_no_microwave, 21:09:36). 0 wrong or dead taps. They noticed the count changing: \"It went from 3 meals to 2, so it's actually filtering.\""
+     },
+     {
+      "criterion": "C5c AFFORDANCE: does NOT say they had to guess the chip was tappable (names e.g. 'Change' as cue)",
+      "met": "yes",
+      "evidence": "They named the cue explicitly: \"That chip says 'Change' so I can tap it.\" They also read the equipment toggles correctly: \"These green ones with ticks look like on/off buttons.\" They never said they were guessing."
+     },
+     {
+      "criterion": "C5d MEMORY: ends on 01ar_after_remembered and answers Q2 that the app will assume hob + one pan (names the chip)",
+      "met": "partly",
+      "evidence": "Log ends on 01ar_after_remembered (21:10:04). In Q2 they named the chip and predicted correctly: \"My guess is it'll still say 'Hob + one pan', because that's what the button on the front screen said\". They hedged it right away: \"Nothing told me whether that was just for tonight or saved for good, so I don't really know.\" The answer came from what the chip happened to show, not from anything telling them the setting was saved. The letter of the criterion is met, but the persistence message is not."
+     },
+     {
+      "criterion": "Main task: reaches Tonight after cooking via a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "Log path: 02c_meals_no_microwave, then 'Spinach & yogurt pasta' (03r_recipe), 'Start cooking' (03cr_cooking), 'I have finished cooking' (05r_done), 'No leftovers' (01ar_after_remembered). The meal card said 25 min, 1 pan, nothing to buy. They skipped steps 2-5 with 'I have finished cooking'. This is an allowed path, not an error."
+     }
+    ],
+    "taps": 7,
+    "seconds": 48,
+    "wrong_or_dead_end_taps": 0,
+    "notes": [
+     {
+      "observation": "Before tapping the primary CTA, the participant checked the 'Tonight I have' chips on Home and corrected the equipment assumption (first tap, 7 s in).",
+      "quote": "That chip says 'Change' so I can tap it. I'm fixing that before I hit the green button, or it'll give me something I can't make.",
+      "interpretation": "The 'Change' label on the chip worked as a clear tap cue, and showing the equipment assumption on Home invited the user to check it before searching. This supports the round-3 chip redesign."
+     },
+     {
+      "observation": "After the microwave toggle, the participant used the live count on the button (3 to 2) and the header on the meals list to confirm the filter had applied.",
+      "quote": "It went from 3 meals to 2, so it's actually filtering.",
+      "interpretation": "The live result count and the repeated constraints in the header gave useful feedback and built trust that the setting had taken effect."
+     },
+     {
+      "observation": "On the recipe page they noticed the fixed 1-portion yield and the one-pan sequencing problem (boil pasta, then wilt spinach in the pan), but went on without help.",
+      "quote": "1 portion? There are two of us. I don't see a way to change that.",
+      "interpretation": "The recipe content does not match the household or a true one-pan setup. This did not block the task, but it lowers trust that the 'fits your equipment' filter means the meal is actually cookable."
+     },
+     {
+      "observation": "The leftovers screen defaulted to '1 portion left' after a recipe the app had said makes 1 portion (confirmed on 05r_done screenshot).",
+      "quote": "It says 1 portion left, but the recipe was 1 portion. That doesn't add up.",
+      "interpretation": "The default leftovers value contradicts the recipe yield. That pushes users to override it and invites wrong data if a hurried user taps 'Save leftovers'."
+     },
+     {
+      "observation": "Back on Tonight, they were unsure whether the whole pasta bag was used up, and noted the food count still read 12 items (confirmed on 01ar_after_remembered screenshot). In Q2 they could not say whether the equipment setting persists.",
+      "quote": "Nothing told me whether that was just for tonight or saved for good, so I don't really know.",
+      "interpretation": "The app does not say whether the equipment setting is tonight-only or saved, or how much of a staple was used. The correct Q2 prediction came from reading the chip, not from the design communicating persistence."
+     }
+    ],
+    "new_problems": [
+     "Recipe yield is fixed at '1 portion' with no servings control. A two-person household cannot scale the recipe.",
+     "The steps of a '1 pan' recipe assume a second vessel or leave sequencing implicit: boil the pasta, then wilt the spinach 'in the pan'. The equipment filter does not guarantee steps that can be cooked with one pan.",
+     "The leftovers counter on 05r_done defaults to '1 portion left' after a 1-portion recipe, which contradicts the yield.",
+     "Nothing on 01c_time_equipment or the Home chip says whether the equipment setting is tonight-only or saved, so users cannot predict tomorrow's state.",
+     "The toast 'Spinach, yogurt and pasta marked as used' does not say how much of a staple (pasta) was used, so it could mean the whole bag. Meanwhile 'See all my food (12 items)' did not change after three items were used, which weakens trust in the inventory.",
+     "Minor: 'I have finished cooking' on step 1 lets users skip the guided steps. It worked for this impatient participant, but step-level data (e.g. timer use) is lost."
+    ],
+    "sus_score": 80
+   }
+  },
+  {
+   "id": "P11",
+   "key": "older",
+   "run": {
+    "steps": [
+     {
+      "screen": "01_home - Tonight: Use first list (Spinach 1 day left, Natural yogurt 2 days, Chicken breast 2 days), 'See all my food (12 items)', 'Tonight I have' with two rounded buttons '30 min · Change' and 'Microwave + pan · Change', green 'Find a meal with these' button, bottom bar.",
+      "think_aloud": "Let me put my glasses on. 'Tonight', Tuesday evening, good, that's today. Spinach has one day left, I'd better use that. Now down here it says 'Tonight I have... Microwave + pan'. Well, no I don't, my microwave isn't working tonight, only the hob and the one pan. It says 'Change' right on it and it has a border round it like a button, so I think I can press that. I won't press the big green one yet, it would give me microwave things.",
+      "action": "tap \"Microwave + pan · Change\"",
+      "result": "Opened a 'Tonight I have' screen with time and equipment choices."
+     },
+     {
+      "screen": "01c_time_equipment - 'Tonight I have', 'Meals are filtered by this'. Time: 15/20/30 (ticked)/45+ min. Equipment (tap all you have): Hob ticked, One pan ticked, Microwave ticked, Oven, Kettle. Note about dark chips with tick. Green 'Show meals (3)'.",
+      "think_aloud": "Right. Thirty minutes is ticked, that's about what I have, half an hour, so I'll leave it. Hob, ticked, yes. One pan, ticked, yes. Microwave is ticked too and dark green, that's the wrong one. It says 'tap all you have', so I suppose if I tap the microwave it will come off. I'll try it gently.",
+      "action": "tap \"Microwave\"",
+      "result": "Microwave became white without a tick; button now reads 'Show meals (2)'."
+     },
+     {
+      "screen": "01c2_microwave_off - Hob and One pan ticked, Microwave/Oven/Kettle unticked, 30 min ticked. 'Show meals (2)'.",
+      "think_aloud": "Good, the microwave has gone white and the little tick is gone, so it's off. Now it's only hob and one pan, that's correct. And the green button went from 3 to 2, so it took away a meal I couldn't make. That makes sense to me. I'll press 'Show meals'.",
+      "action": "tap \"Show meals (2)\"",
+      "result": "Meals for tonight list with two options."
+     },
+     {
+      "screen": "02c_meals_no_microwave - 'Meals for tonight', 'Using spinach, yogurt, chicken · 30 min · hob + one pan'. Card 1: Spinach & yogurt pasta, 25 min incl. clean-up, 1 pan, Nothing to buy. Card 2: Chicken & spinach wrap, 20 min, 1 pan, Missing: tortilla wraps.",
+      "think_aloud": "At the top it says hob plus one pan, good, it listened to me. Two meals. The wrap needs tortilla wraps, and I haven't got any and I'm not going out to the shop in the evening. The pasta says 'Nothing to buy' and it uses the spinach that runs out tomorrow. Twenty-five minutes, fits my half hour. I'll have the pasta. The whole box has a border, I'll tap on the name.",
+      "action": "tap \"Spinach & yogurt pasta\"",
+      "result": "Recipe screen opened."
+     },
+     {
+      "screen": "03r_recipe - Spinach & yogurt pasta, 25 min incl. clean-up · 1 pan · 1 portion. Uses your food: Spinach, Natural yogurt, Pasta (Staple, OK). Steps (5): boil pasta, wilt spinach in the pan, stir in yogurt off the heat... Green 'Start cooking'.",
+      "think_aloud": "One portion, that's just right for me on my own. Spinach, yogurt and the pasta from the cupboard. Steps: boil the pasta, then wilt the spinach in the pan. Hmm, boil the pasta in the pan and then the spinach in the same pan? I suppose I drain it first. Only one pan, so that's fine. Let me start, the big green button.",
+      "action": "tap \"Start cooking\"",
+      "result": "Step 1 of 5 cooking screen."
+     },
+     {
+      "screen": "03cr_cooking - Step 1 of 5, Boil the pasta, instructions, grey box '10:00 Start 10-minute timer', green 'Next step', outlined 'I have finished cooking'.",
+      "think_aloud": "Step 1, boil the pasta, ten minutes. There's a big 10:00 with 'Start 10-minute timer' under it, I'd probably use my kitchen timer anyway. I don't want to press 'I have finished cooking', I haven't finished, I've only just begun. I'll go carefully through the steps with 'Next step'.",
+      "action": "tap \"Next step\"",
+      "result": "Jumped to Step 5 of 5 'Mix and serve'."
+     },
+     {
+      "screen": "03dr_cooking_last - Step 5 of 5, Mix and serve: take pan off heat, stir in yogurt and drained pasta. Serve straight away. Green 'Finish cooking'.",
+      "think_aloud": "Oh, it went from step 1 straight to step 5. Where did 2, 3 and 4 go? I wanted to see the spinach part. Well, I saw them on the recipe page before, wilt the spinach and so on. This one says take it off the heat and stir in the yogurt and the pasta. Fine, I'll pretend I've done it and press 'Finish cooking'.",
+      "action": "tap \"Finish cooking\"",
+      "result": "'Meal done!' screen."
+     },
+     {
+      "screen": "05r_done - Meal done! You used spinach, yogurt and pasta. About 1 200 HUF of food saved. Any leftovers? - 1 portion left + . Green 'Save leftovers (use within 3 days)', outlined 'No leftovers'.",
+      "think_aloud": "Meal done, lovely. It says I used spinach, yogurt and pasta, that's right. Saved 1,200 forints, how nice. Now 'Any leftovers', and it says '1 portion left'. But it was one portion and I ate it, there's nothing left. Why does it say one portion left? I'm not going to press the green one, that would save leftovers I don't have. 'No leftovers' is what's true.",
+      "action": "tap \"No leftovers\"",
+      "result": "Back on the Tonight home screen with a message 'Spinach, yogurt and pasta marked as used. Undo'."
+     },
+     {
+      "screen": "01ar_after_remembered - Tonight, 1 item to use first (Chicken breast 2 days left), 'See all my food (12 items)', 'Tonight I have: 30 min · Change' and 'Hob + one pan · Change', black bar 'Spinach, yogurt and pasta marked as used. Undo'.",
+      "think_aloud": "There we are. It says spinach, yogurt and pasta are marked as used, and only the chicken is left to use first now, for tomorrow I suppose. And it still says 'Hob + one pan' down there, so it kept what I told it. I think I've done what was asked, I chose a meal with my own food and cooked it through to the end. I'll stop here.",
+      "action": "None - task finished",
+      "result": "Believes task is complete."
+     }
+    ],
+    "believes_done": true,
+    "answer_q1": "At first, no. It thought I had a microwave and a pan, it said so on the first page. But it had a 'Change' on that button, so I pressed it, took the tick off the microwave, and left hob and one pan ticked. Then the meals page said 'hob + one pan' at the top, so I knew it had understood. It wasn't hard once I saw the word 'Change'. But if I'd been in a hurry and pressed the big green button straight away, I'd have got microwave meals and not noticed.",
+    "answer_q2": "I think it will say 'Hob + one pan' again, because when I came back to the first page that's what it showed, not the microwave any more. But I'm not sure, because it's under 'Tonight I have', and tonight is tonight. Tomorrow it might go back to the microwave, or it might keep thinking my microwave is broken after I've had it mended. Nothing told me whether it would keep it or for how long. I'd want it to ask me, or tell me plainly 'we'll remember this'.",
+    "sus": [
+     3,
+     2,
+     4,
+     2,
+     4,
+     2,
+     4,
+     2,
+     4,
+     2
+    ],
+    "hardest_moment": "Two small moments. On the first page I had to notice for myself that it thought I had a microwave. It was only the small word 'Change' on that button that showed me I could correct it. Then at the end it said '1 portion left' when the recipe was for one person and I'd eaten it all, so I had to stop and think before I pressed 'No leftovers'. And in the cooking steps it went from step 1 straight to step 5, which confused me a little."
+   },
+   "obs": {
+    "participant": "P11 (AI-simulated participant): 72, retired nurse, lives alone, careful, wears reading glasses, slow and cautious with phone apps. Referred to as they/them. Round 3, task HW9R3.",
+    "criteria": [
+     {
+      "criterion": "C5a FIND: opens the equipment control without being prompted (log shows 01c_time_equipment)",
+      "met": "yes",
+      "evidence": "Log line 2, 21:09:24, is their first tap: 'Microwave + pan · Change' from 01_home to 01c_time_equipment. The task never mentioned the microwave. Think-aloud: \"my microwave isn't working tonight... It says 'Change' right on it\"."
+     },
+     {
+      "criterion": "C5b TOGGLE: switches the microwave off and reaches 02c_meals_no_microwave with at most 1 wrong or dead tap",
+      "met": "yes",
+      "evidence": "Log lines 3-4: they tapped 'Microwave' (01c_time_equipment to 01c2_microwave_off, 21:09:30), then 'Show meals (2)' (to 02c_meals_no_microwave, 21:09:37). No wrong or dead taps. They read the count change as feedback: \"the green button went from 3 to 2, so it took away a meal I couldn't make.\""
+     },
+     {
+      "criterion": "C5c AFFORDANCE: does not say they had to guess the chip was tappable (for example, names 'Change' as the cue)",
+      "met": "yes",
+      "evidence": "They named 'Change' and the border as the cue: \"It says 'Change' right on it and it has a border round it like a button, so I think I can press that.\" In Q1: \"It wasn't hard once I saw the word 'Change'.\" They did not report guessing. Caveat: in hardest_moment they said they \"had to notice for myself that it thought I had a microwave\"."
+     },
+     {
+      "criterion": "C5d MEMORY: ends on 01ar_after_remembered and answers Q2 that the app will assume hob + one pan, naming the 'Hob + one pan' chip",
+      "met": "yes",
+      "evidence": "Log line 9 ends on 01ar_after_remembered (21:10:08). In Q2 they named the chip: \"I think it will say 'Hob + one pan' again, because when I came back to the first page that's what it showed.\" They hedged straight away: \"But I'm not sure... tonight is tonight. Tomorrow it might go back to the microwave.\" The literal criterion is met, but their confidence is low."
+     },
+     {
+      "criterion": "Main task: gets back to the Tonight screen after cooking a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "Path in the log: 02c_meals_no_microwave, then 'Spinach & yogurt pasta' (1 pan, Nothing to buy), recipe, cooking, done, 'No leftovers', then 01ar_after_remembered with the toast 'Spinach, yogurt and pasta marked as used'. believes_done = true."
+     }
+    ],
+    "taps": 8,
+    "seconds": 52,
+    "wrong_or_dead_end_taps": 0,
+    "notes": [
+     {
+      "observation": "On the home screen they spotted that the equipment default was wrong. They chose to correct it before pressing the main button.",
+      "quote": "I won't press the big green one yet, it would give me microwave things.",
+      "interpretation": "The 'Microwave + pan · Change' chip makes the assumption visible enough for a careful user to catch it. In Q1 they said a hurried user who pressed the green button would \"have got microwave meals and not noticed\", so the default is still a risk."
+     },
+     {
+      "observation": "When they turned the microwave off, they took the chip turning white, the tick disappearing and the count going from 3 to 2 as confirmation.",
+      "quote": "the green button went from 3 to 2, so it took away a meal I couldn't make. That makes sense to me.",
+      "interpretation": "The live count on 'Show meals (N)' works as immediate feedback. Together with the colour and tick change, the toggle state was clear without colour alone."
+     },
+     {
+      "observation": "After tapping 'Next step' on step 1, the cooking flow jumped from step 1 straight to step 5 of 5.",
+      "quote": "Oh, it went from step 1 straight to step 5. Where did 2, 3 and 4 go?",
+      "interpretation": "This is a prototype wiring gap (03cr_cooking to 03dr_cooking_last), not a participant error. It broke their trust in the step sequence, and the steps they skipped held the spinach step, which is the point of the meal."
+     },
+     {
+      "observation": "On the done screen, the leftovers stepper said '1 portion left' after they had cooked one portion for one person.",
+      "quote": "But it was one portion and I ate it, there's nothing left. Why does it say one portion left?",
+      "interpretation": "The stepper's default contradicts the recipe's portion count. A less careful user might press the green 'Save leftovers' and record food that does not exist."
+     },
+     {
+      "observation": "They read 'Hob + one pan' on the returning home screen as kept, but did not know how long it would last.",
+      "quote": "Nothing told me whether it would keep it or for how long.",
+      "interpretation": "The memory is shown on screen but its scope is not explained. The 'Tonight I have' label suggests it applies only for this evening. An explicit message like 'we'll remember this' (their wording), or an option to keep it until changed, would settle Q2."
+     }
+    ],
+    "new_problems": [
+     "The cooking flow skips steps 2-4: 'Next step' on Step 1 of 5 goes to Step 5 of 5 (03cr_cooking to 03dr_cooking_last). The participant lost the spinach step and became less confident.",
+     "The leftovers stepper on 05r_done defaults to '1 portion left' after a 1-portion recipe. The default contradicts the recipe and invites a false 'Save leftovers'.",
+     "How long the equipment memory lasts is not stated. The participant was unsure whether 'Hob + one pan' lasts only tonight or stays until changed, and asked to be told plainly or asked.",
+     "The recipe step wording is unclear for one pan: it says boil the pasta and then wilt the spinach in the pan, with no drain step between them. The participant had to infer the order.",
+     "The wrong default (microwave) is caught only if the user reads the chip first. The participant said a hurried user pressing the green button would get microwave meals without noticing."
+    ],
+    "sus_score": 72.5
+   }
+  },
+  null,
+  {
+   "id": "P13",
+   "key": "older2",
+   "run": {
+    "steps": [
+     {
+      "screen": "01_home - Tonight: Use first list (Spinach 1 day left, Natural yogurt 2 days, Chicken breast 2 days), 'See all my food (12 items)', 'Tonight I have' with two oval shapes '30 min · Change' and 'Microwave + pan · Change', big green 'Find a meal with these' bar at the bottom.",
+      "think_aloud": "Let me put my glasses right. 'Tonight', Tuesday evening, that's today. Spinach, yogurt, chicken, those are in my fridge, good, it knows. Now here it says 'Microwave + pan'. Well, the microwave isn't working tonight, the lady said only the hob and the one pan. Hmm. Next to it is the word 'Change' inside a sort of oval. Is that something you press, or is it just a label? The big green bar at the bottom is clearly a button, it looks like one. But if I press that, it will think I have a microwave. I'll try pressing the oval with 'Change' in it and see what happens. If nothing happens I'll know.",
+      "action": "tap \"Microwave + pan · Change\"",
+      "result": "Opened a 'Tonight I have' screen with time and equipment choices."
+     },
+     {
+      "screen": "01c_time_equipment - 'Tonight I have', 'Meals are filtered by this'. Time: 15 / 20 / 30 min (30 is dark with a tick) / 45+. Equipment '(tap all you have)': Hob, One pan, Microwave dark with ticks; Oven, Kettle white. Note about dark chips with ticks. Green 'Show meals (3)' button.",
+      "think_aloud": "Oh, it did something. Good. 30 minutes is already chosen, that's right, I have about half an hour. Equipment, 'tap all you have'. Hob, one pan, microwave are all dark with a little tick. So the ticked ones are what it thinks I have. I want the microwave off. It says tap the ones you have, it doesn't say how to take one away, but I suppose if I tap it again it goes back to white. I'll try tapping 'Microwave'.",
+      "action": "tap \"Microwave\"",
+      "result": "Microwave turned white without a tick; button now reads 'Show meals (2)'."
+     },
+     {
+      "screen": "01c2_microwave_off - Hob and One pan ticked, Microwave now white. Green 'Show meals (2)'.",
+      "think_aloud": "There, the microwave went white and lost its tick. Hob and one pan are still dark. That's exactly my kitchen tonight. And the green button changed from 3 to 2, so I suppose there's one fewer meal now. Fine. The green bar says 'Show meals', that is a button, I'll press it.",
+      "action": "tap \"Show meals (2)\"",
+      "result": "Meals for tonight list with two meals."
+     },
+     {
+      "screen": "02c_meals_no_microwave - 'Meals for tonight', 'Using spinach, yogurt, chicken · 30 min · hob + one pan'. Card 1: Spinach & yogurt pasta, uses spinach, yogurt, 25 min incl. clean-up, 1 pan, Nothing to buy. Card 2: Chicken & spinach wrap, 20 min, Missing: tortilla wraps.",
+      "think_aloud": "Up at the top it says 'hob + one pan', so it listened to me. Two meals. The wrap needs tortilla wraps, I don't have those and I'm not going out to the shop at this hour. The pasta says 'Nothing to buy' and uses the spinach, which goes off tomorrow. That's the one. There's no button on these boxes though, just writing in a box. Do I press the box? I'll try pressing the name of the pasta.",
+      "action": "tap \"Spinach & yogurt pasta\"",
+      "result": "Opened the recipe page for Spinach & yogurt pasta."
+     },
+     {
+      "screen": "03r_recipe - Spinach & yogurt pasta, 25 min incl. clean-up · 1 pan · 1 portion. Uses your food: Spinach (1 day left), Natural yogurt (2 days left), Pasta (Staple, OK). Steps (5): 1 Boil the pasta (10 min), 2 Wilt the spinach in the pan, 3 Stir in the yogurt off the heat... Green 'Start cooking' button.",
+      "think_aloud": "Good, pressing the name worked. One portion, that's right for me, it's only me. Pasta I always have in the cupboard. Steps: boil the pasta, then wilt the spinach in the pan. Hmm, I've only got the one pan, so I'd have to boil the pasta, drain it, and then use the same pan. It does say '1 pan' at the top so I suppose that's what they mean. It could say so more plainly. Anyway, 'Start cooking' in green, I'll press that.",
+      "action": "tap \"Start cooking\"",
+      "result": "Step 1 of 5 screen: Boil the pasta, with a 10:00 timer box."
+     },
+     {
+      "screen": "03cr_cooking - 'Step 1 of 5', Boil the pasta, 'Bring a pan of salted water to the boil and add the pasta. Cook for 10 minutes.' Grey box '10:00 Start 10-minute timer'. Green 'Next step', white outlined 'I have finished cooking'.",
+      "think_aloud": "Step 1, boil the pasta. The writing is nice and big here, I can read it. There's a grey box with 10:00 and 'Start 10-minute timer'. Is that a button? It's grey, like the picture boxes earlier that weren't anything. I have my own kitchen timer anyway. I won't press 'I have finished cooking', I haven't finished, I've only just started. I'll go 'Next step' like going through a recipe book page by page.",
+      "action": "tap \"Next step\"",
+      "result": "Jumped to 'Step 5 of 5: Mix and serve'."
+     },
+     {
+      "screen": "03dr_cooking_last - 'Step 5 of 5', Mix and serve, 'Take the pan off the heat, stir in the yogurt and the drained pasta. Serve straight away.' Green 'Finish cooking'.",
+      "think_aloud": "Wait, step 5? Where did 2, 3 and 4 go? I pressed it only once. Did I press it too hard, or twice? I wanted to read the spinach part. Hmm. Well, I saw on the page before it was wilt the spinach and stir in the yogurt, so I more or less know. Mix and serve. All right. I'll pretend I've cooked it and eaten it. 'Finish cooking', the green one.",
+      "action": "tap \"Finish cooking\"",
+      "result": "'Meal done!' screen asking about leftovers."
+     },
+     {
+      "screen": "05r_done - 'Meal done!', 'You used spinach, yogurt and pasta.', 'About 1 200 HUF of food saved this time.', 'Any leftovers?' with - / '1 portion left' / + circles. Green 'Save leftovers (use within 3 days)', white 'No leftovers'.",
+      "think_aloud": "Meal done, very nice. It saved me 1,200 forints, well, that's something. Now 'Any leftovers? 1 portion left'. But I only made one portion and I ate it. Why does it say there's one left? That's odd. There's a minus in a circle I could press, but I think the simpler thing is this white box at the bottom, 'No leftovers'. It has a border round it like the green one, so I think it's a button too.",
+      "action": "tap \"No leftovers\"",
+      "result": "Back on the Tonight screen with a black message 'Spinach, yogurt and pasta marked as used. Undo'."
+     },
+     {
+      "screen": "01ar_after_remembered - Tonight, '1 item to use first': Chicken breast 2 days left. 'See all my food (12 items)'. Tonight I have: '30 min · Change', 'Hob + one pan · Change'. Black strip: 'Spinach, yogurt and pasta marked as used. Undo'. Green 'Find a meal with these'.",
+      "think_aloud": "Back to the start. It says spinach, yogurt and pasta marked as used, and the spinach and yogurt are gone from the list, only the chicken is left. Good, it crossed them off. And down here it now says 'Hob + one pan', so it's kept what I told it. Though it still says 12 items for all my food, I'd have thought it would be fewer now. I think that's me done, I chose a meal and cooked it through to the end. I'll tell the lady I've finished.",
+      "action": "Stop - task done",
+      "result": "Participant states the task is finished after 7 taps."
+     }
+    ],
+    "believes_done": true,
+    "answer_q1": "Yes, in the end it did, but only because I noticed it was wrong at first. On the front page it said 'Microwave + pan', and my microwave wasn't working tonight. I pressed the oval with 'Change' in it, not really knowing if it was a button, and then I could tap the microwave to take its tick off, leaving the hob and one pan. After that the meals page said 'hob + one pan' at the top, so I knew it had listened. If I hadn't read carefully I'd have pressed the big green button and it would have given me microwave meals.",
+    "answer_q2": "I think it will say 'Hob + one pan' tomorrow, because when I came back to the front page it said 'Hob + one pan' instead of microwave. So it seems to remember. But nothing actually told me 'we'll keep this for tomorrow', I'm only guessing from the front page. And if my microwave is fixed by tomorrow I'd have to remember to go and change it back myself, I suppose. It also still said 30 minutes, so probably that stays too.",
+    "sus": [
+     3,
+     2,
+     4,
+     3,
+     4,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "hardest_moment": "Two moments. First, on the front page, deciding whether 'Microwave + pan · Change' was something to press at all; it looked like a label in an oval, and only the green bar clearly looked like a button. Second, pressing 'Next step' once and landing on 'Step 5 of 5', which made me think I had pressed it wrong and skipped the spinach instructions. The 'Any leftovers? 1 portion left' after cooking a single portion also puzzled me."
+   },
+   "obs": {
+    "participant": "P13 (AI-simulated participant, they/them): 79, retired, lives alone, has never used a cooking app, uses larger text, unsure what counts as a button. Round 3, PantryFirst prototype.",
+    "criteria": [
+     {
+      "criterion": "C5a FIND: opens the equipment control unprompted (log shows 01c_time_equipment)",
+      "met": "yes",
+      "evidence": "In the log, the first tap is at 21:09:27: 'Microwave + pan · Change' goes from 01_home to 01c_time_equipment. They did this without prompting, because they remembered the microwave was broken: \"the microwave isn't working tonight, the lady said only the hob and the one pan.\""
+     },
+     {
+      "criterion": "C5b TOGGLE: switches microwave off and reaches 02c_meals_no_microwave with at most 1 wrong/dead tap",
+      "met": "yes",
+      "evidence": "In the log, at 21:09:35 'Microwave' goes from 01c_time_equipment to 01c2_microwave_off, and at 21:09:41 'Show meals (2)' leads to 02c_meals_no_microwave. That took 3 taps with 0 wrong or dead taps. They guessed how to turn it off: \"it doesn't say how to take one away, but I suppose if I tap it again it goes back to white.\""
+     },
+     {
+      "criterion": "C5c AFFORDANCE: does NOT say they had to guess the chip was tappable",
+      "met": "no",
+      "evidence": "They said they were guessing: \"Is that something you press, or is it just a label?\" and \"I'll try pressing the oval with 'Change' in it and see what happens. If nothing happens I'll know.\" In Q1: \"I pressed the oval with 'Change' in it, not really knowing if it was a button.\" Hardest moment: \"it looked like a label in an oval, and only the green bar clearly looked like a button.\" They did name 'Change', but they did not trust it as a sign that the oval was a button."
+     },
+     {
+      "criterion": "C5d MEMORY: ends on 01ar_after_remembered and answers Q2 that the app will assume hob + one pan (names the chip)",
+      "met": "yes",
+      "evidence": "In the log, the last tap at 21:10:14 lands on 01ar_after_remembered. Their Q2 answer: \"I think it will say 'Hob + one pan' tomorrow, because when I came back to the front page it said 'Hob + one pan' instead of microwave.\" They also said this was inferred, not told: \"nothing actually told me 'we'll keep this for tomorrow', I'm only guessing from the front page.\""
+     },
+     {
+      "criterion": "Main task: reaches Tonight after cooking via a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "The log path was 02c_meals_no_microwave, then 'Spinach & yogurt pasta' (03r_recipe), then Start cooking, then Next step, then Finish cooking (05r_done), then No leftovers, ending on 01ar_after_remembered. The meal list header read 'hob + one pan', and the chosen meal used spinach ('1 day left') with 'Nothing to buy'. They believed they were done: \"I chose a meal and cooked it through to the end.\" Cooking steps 2 to 4 were never shown (see new problems)."
+     }
+    ],
+    "taps": 8,
+    "seconds": 58,
+    "wrong_or_dead_end_taps": 0,
+    "notes": [
+     {
+      "observation": "On 01_home they paused over the 'Microwave + pan · Change' chip and unsure whether it was interactive. Only after 11 s (21:09:16 to 21:09:27) did they tap it as a test.",
+      "quote": "Is that something you press, or is it just a label?",
+      "interpretation": "The chip is easy to find when the participant's own situation sends them there, but it does not look like a button to a first-time, low-digital-literacy user. The word 'Change' did not make it read as tappable. This is why C5c failed."
+     },
+     {
+      "observation": "On step 1 of cooking they tapped 'Next step' once and landed on 'Step 5 of 5'. They blamed themselves for this.",
+      "quote": "Wait, step 5? Where did 2, 3 and 4 go? I pressed it only once. Did I press it too hard, or twice?",
+      "interpretation": "The prototype jumps from step 1 to step 5. Older users read this as their own mistake, and they missed the spinach instructions. The cooking flow needs every step, or at least an honest 'steps 2-4 not in prototype' placeholder."
+     },
+     {
+      "observation": "On 05r_done the leftovers stepper showed '1 portion left' after a 1-portion recipe. They avoided the stepper and chose 'No leftovers'.",
+      "quote": "But I only made one portion and I ate it. Why does it say there's one left?",
+      "interpretation": "The default leftover count contradicts the portion size shown on the recipe. This adds confusion at the very end of the task and could lead to phantom leftovers being saved."
+     },
+     {
+      "observation": "They inferred memory only from the chip label on the home screen when they returned. They saw no confirmation that the setting would carry over.",
+      "quote": "nothing actually told me 'we'll keep this for tomorrow', I'm only guessing from the front page.",
+      "interpretation": "Persistence works, and they correctly predicted it (C5d met), but it is implicit. A short confirmation line would turn a guess into knowledge, and a reminder would cover the microwave being fixed later."
+     },
+     {
+      "observation": "They avoided the grey '10:00 Start 10-minute timer' box, saying it looked like the non-interactive grey boxes elsewhere. They also tapped the meal name because the cards had no visible button.",
+      "quote": "Is that a button? It's grey, like the picture boxes earlier that weren't anything.",
+      "interpretation": "The affordance problem is not limited to the chip. Grey boxes and borderless cards look the same whether or not they are interactive. This user treats only the green, bordered bars as buttons."
+     }
+    ],
+    "new_problems": [
+     "Cooking mode: on Step 1 of 5, 'Next step' jumps straight to Step 5 of 5. Steps 2-4 (including wilting the spinach) are skipped, and the participant thought they had pressed it wrong.",
+     "Leftovers: 05r_done defaults to '1 portion left' even though the recipe was 1 portion and the participant ate it. The default should be 0, or match the cooked portions minus 1.",
+     "Inventory count: 'See all my food (12 items)' still reads 12 after spinach, yogurt and pasta were marked as used. The participant noticed: \"I'd have thought it would be fewer now.\"",
+     "Timer: the grey '10:00 Start 10-minute timer' box does not read as a button, so the participant ignored it.",
+     "Meal cards on 02c have no visible tap target. The participant had to guess, tapping the meal name.",
+     "The equipment sheet says 'tap all you have' but does not say that tapping again removes an item. The participant had to guess how to deselect.",
+     "No confirmation that the equipment change will be kept for future evenings, and no prompt to revisit it, e.g. when the microwave is fixed.",
+     "The recipe says '1 pan' but does not say plainly that the pasta must be boiled and drained first so the same pan can be reused for the spinach.",
+     "Small discrepancy: the participant reported finishing 'after 7 taps', but the log records 8."
+    ],
+    "sus_score": 65
+   }
+  }
+ ],
+ "compare": {
+  "table": [
+   {
+    "criterion": "C5a FIND: opens equipment control (log shows 01c_time_equipment)",
+    "round2": "4 / 4, but prompted: the task setup said \"no microwave tonight\"",
+    "round3": "4 / 4 unprompted (P12: no data, so 4 of the 5 planned). It was the first tap for all 4, 7-11 s after start",
+    "change": "Not comparable. Round 2 measured following a prompt and round 3 measured finding the control without one. Round 3 is the first evidence that people find it unprompted.",
+    "strength": "Moderate for this sample. 4/4 is consistent, but the participants are AI-simulated, n=4, and every persona had been told their microwave was broken. A real user whose microwave works has no reason to check the chip, so the hurried-user risk was not tested."
+   },
+   {
+    "criterion": "C5b TOGGLE: microwave off, reaches 02c_meals_no_microwave with at most 1 wrong/dead tap",
+    "round2": "4 / 4, 0 dead taps",
+    "round3": "4 / 4, 0 wrong or dead taps (3 taps from home for each)",
+    "change": "No change. Already at ceiling.",
+    "strength": "Moderate. Same result in both rounds. P13 had to guess how to deselect because the sheet says \"tap all you have\" and says nothing about removing items."
+   },
+   {
+    "criterion": "C5c AFFORDANCE: does not report guessing that the chip is tappable (names 'Change' as the cue)",
+    "round2": "0 / 4 (all 4 said they had to guess)",
+    "round3": "3 / 4 (P9, P10 and P11 named 'Change'. P13, aged 79 with no app experience, failed: \"Is that something you press, or is it just a label?\")",
+    "change": "Improved, from 0/4 to 3/4. This is the clearest effect of the 'Change' wording.",
+    "strength": "Moderate. The direction is consistent and the effect is large. The samples are small and simulated, and P9 hedged (\"I think I can tap it\"). The one failure was the participant with the lowest digital literacy, and the round-2 sample had no comparable profile."
+   },
+   {
+    "criterion": "C5d MEMORY: ends on 01ar_after_remembered and predicts in Q2 that tomorrow is hob + one pan, naming the chip",
+    "round2": "0 / 4 (the design reset the chip, and 3/4 saw it go back to \"Microwave + pan\")",
+    "round3": "3 / 4 met, 1 / 4 partly met (P10). All 4 ended on 01ar_after_remembered and all 4 predicted correctly, but all 4 said they were guessing because nothing said the setting was saved, and the label \"Tonight I have\" suggests a reset.",
+    "change": "Improved on the letter of the criterion. The design change (remembering the setting) works on screen, but it does not tell people the setting persists.",
+    "strength": "Weak to moderate. Round 2 tested a different design (reset vs remember), so this is not a like-for-like usability comparison. The Q2 answers came from reading the chip, and 4/4 had low confidence."
+   },
+   {
+    "criterion": "Main task: reaches Tonight after cooking a spinach meal that fits hob + one pan",
+    "round2": "Not reported in the brief (the round-2 summary covers only the control and the filtered list)",
+    "round3": "4 / 4 (all chose 'Spinach & yogurt pasta'). 7-8 taps, 48-58 s, believes_done true",
+    "change": "Cannot be determined. No round-2 figure is available.",
+    "strength": "Moderate for round 3 on its own. However, 3/4 never saw cooking steps 2-4 because of a prototype wiring jump, so success here does not cover the full cooking flow."
+   },
+   {
+    "criterion": "SUS mean",
+    "round2": "79.4 (n=4)",
+    "round3": "76.3 (n=4: 87.5, 80, 72.5, 65)",
+    "change": "-3.1 points. Within noise at n=4 with different participants. The round-3 scores follow age and digital literacy (the two older participants were lowest).",
+    "strength": "Weak. Simulated SUS from 4 different people in each round cannot support any claim about change."
+   }
+  ],
+  "observation": "All participants in both rounds were AI-simulated personas generated from the prototype, not real people. Round 3 planned 5 participants, but output arrived for only 4 (P9 student, P10 couple, P11 aged 72, P13 aged 79). P12 is missing, so every round-3 figure is out of 4.\n\nWith the chip reading \"Microwave + pan · Change\", all 4 opened the equipment control on their first tap without any mention of the microwave in the task. All 4 turned the microwave off and reached the filtered list with 0 wrong taps. They used the live count on the \"Show meals\" button (3 to 2) and the \"hob + one pan\" header to confirm the filter had applied.\n\nThree of 4 named 'Change' as the tap cue. P13, the oldest and least experienced, still saw the chip as \"a label in an oval\" and tapped it only as a test. After cooking, all 4 saw \"Hob + one pan · Change\" and predicted correctly that tomorrow would keep it. All 4 said this was a guess: nothing said \"saved\", and the label \"Tonight I have\" suggests it resets. P11 asked for a plain \"we'll remember this\". Two participants raised a related problem: if the microwave is fixed, they would have to remember to switch it back.\n\nProblems unrelated to D5 came up repeatedly:\n- The leftovers stepper defaulted to \"1 portion left\" after a 1-portion meal (4/4 noticed).\n- \"Next step\" jumped from step 1 to step 5 (P9, P11 and P13 noticed; P10 skipped the steps). P13 blamed themselves for it.\n- The recipe called itself \"1 pan\" with no drain step between boiling pasta and wilting spinach (P9, P10, P11, P13).\n- The food count stayed at 12 items after three items were marked used (P10, P13).\n- The chip summary left out the hob (P9).\n- The servings were fixed at 1 portion for a two-person household (P10).",
+  "conclusion": "The round-3 changes to D5 did what they were meant to, within the limits of a small simulated sample.\n\nThe 'Change' wording turned the chip from something people had to guess at (0/4) into something most of them recognised as tappable (3/4). Remembering the setting turned a reset (0/4) into a correct prediction for tomorrow (4/4 predicted correctly; 3/4 met C5d strictly). Finding the control without a prompt also held (4/4), which round 2 never tested.\n\nTwo things are still unresolved. First, the memory is invisible as a promise: everyone guessed rather than knew. Second, the chip still did not read as a button for the oldest, least digitally confident participant.\n\nRecommendation: keep the D5 direction (a visible, editable assumption that the app remembers). Do not treat it as finished until persistence is stated explicitly and the affordance is checked with real low-literacy users.",
+  "not_changed_or_worse": [
+   "SUS fell slightly (79.4 to 76.3). This is within noise, but it did not improve, and the lowest scores came from the two oldest participants (72.5 and 65).",
+   "Persistence is still not communicated. 4/4 called their Q2 answer a guess, and the label 'Tonight I have' actively suggests a nightly reset. This is a gap in what the screen says, not in how the app behaves.",
+   "A new consequence of remembering appeared: 2/4 (P10, P11) worried that a remembered 'no microwave' will stay after the microwave is fixed, and P10 said they would not notice until they were shown the wrong meals. Round 2's reset design did not have this problem.",
+   "Affordance for low-literacy users is not solved. P13 still had to guess the chip was a button, and also could not tell the grey timer box or the meal cards were tappable. The visual language (only green bordered bars look like buttons) was not changed.",
+   "The default-microwave risk remains. P11 and P13 said a hurried user who pressed the big green button would get microwave meals without noticing. Round 3 does not test this, because every persona was primed about the broken microwave.",
+   "The chip label 'Microwave + pan' leaves out the hob even when the hob is selected, so the summary does not match the setting (P9).",
+   "Problems outside D5 that showed up in this round: the leftovers default of '1 portion left' after a 1-portion meal (4/4), the cooking flow jumping from step 1 to step 5 (seen by 3/4, and P13 blamed themselves), steps that are not truly one-pan, the inventory count not updating, and fixed servings. None of these is a D5 regression, but they lower trust in the filter ('fits your equipment' does not guarantee the meal can be cooked)."
+  ],
+  "limitations": [
+   "All participants in both rounds were AI-simulated, not real people. Their think-aloud, SUS scores and hedges are model-generated and may be more articulate, more consistent or more suggestible than real behaviour. The results show where problems are likely, not how often they happen.",
+   "Round 3 produced data for 4 of the 5 planned participants. P12 is missing, so the 'x / 5' format could not be filled and all figures are out of 4.",
+   "The rounds are not like-for-like. C5a was prompted in round 2 and unprompted in round 3. C5d tested a resetting design in round 2 and a remembering design in round 3. The participants were different, and the round-2 main-task figure was not reported.",
+   "The round-3 task was 'unprompted' only in its wording. Every persona's backstory included a broken microwave, so the scenario that matters most (a user who does not think to check the assumption) was not tested.",
+   "C5d accepts a correct prediction even when the participant calls it a guess, so the strict pass rate (3/4) overstates how well the design communicates persistence.",
+   "Prototype wiring problems (step 1 jumping to step 5, the leftovers default) affected the later part of the flow and may have lowered SUS for reasons unrelated to D5.",
+   "Samples of 4 cannot support any statistical claim, including the SUS difference. P13 noted 7 taps but the log recorded 8; the logs were used."
+  ],
+  "stopping_rule": "Not met.\n\nOn the sample, C5a, C5b and the main task were met 4/4. C5c (3/4) and C5d (3/4 strict, 1 partly met, with 4/4 guessing) were not met for every participant.\n\nNot all remaining problems are low severity:\n- Persistence is not communicated, and the setting can stay stale after the microwave is fixed. Severity: medium, because it can quietly produce wrong meal suggestions on a later day.\n- The leftovers default can record phantom food. Severity: medium, a data-integrity problem.\n- The chip did not read as a button for a low-literacy user. Severity: medium for that segment.\n\nThe step 1 to step 5 jump is a prototype defect, not a design finding, but it should be fixed so it stops confounding results.\n\nThe evidence also comes only from simulated participants, and one round-3 participant is missing. Close D5 only after one more round that fixes these issues and includes real participants.",
+  "next_steps": [
+   "Uncertainty: does stating persistence plainly turn the guess into knowledge, and does it stop the stale-setting problem? Rename 'Tonight I have' (for example 'My kitchen'). After a change, show a line such as 'Saved until you change it'. Then test whether Q2 answers become confident, without hedging, in at least 4 of 5 participants. Add a follow-up scenario on 'next day, microwave fixed' to see whether people notice the chip and switch it back before searching.",
+   "Uncertainty: is the 'Change' chip tappable-looking enough for older and low-literacy users, and do people check it at all when not primed? Test with real participants, including at least 2 aged over 70 or new to apps. Use a version with a stronger button style (border, chevron or pencil icon, full label such as 'Hob + pan + microwave') and include a non-primed condition where the equipment mismatch is not part of the backstory. Measure the C5a find rate and C5c guessing. Before that round, fix the step 1 to step 5 wiring and the leftovers default so they do not confound the results."
+  ]
+ }
+}

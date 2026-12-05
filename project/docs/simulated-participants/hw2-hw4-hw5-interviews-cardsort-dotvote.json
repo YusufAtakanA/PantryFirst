@@ -1,0 +1,995 @@
+{
+ "interviews": [
+  {
+   "participant": "P1 (SIMULATED, AI persona): 22, 3rd-year university student, shares a flat with 3 others (one shared fridge, hob, microwave, unreliable oven). Cooks for one 3-4 times a week, orders delivery 1-2 times a week. Tight budget, tired after evening lectures.",
+   "transcript": [
+    {
+     "speaker": "Interviewer",
+     "text": "Thanks for doing this. It should take about 20 minutes. There are no right or wrong answers. I'm interested in what actually happened, not what should happen. To start, could you tell me a bit about where you live and what your kitchen is like?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yeah, sure. I'm in a flat with three other people, all students. The kitchen is small. There's one fridge we all share. I get one shelf and half of a door shelf. There's a hob with four rings, but one of them barely works, and a microwave. There's an oven too, but it's kind of broken. It's either off or burning everything, so nobody really uses it. I think one of my flatmates made a pizza in it once and set off the smoke alarm."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "And what about cupboard or freezer space?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I've got one cupboard, the high one, which is annoying. The freezer is just the little compartment at the top of the fridge, and honestly it's mostly ice and someone's frozen peas from last year. I keep a bag of frozen chips in there, and that's about it."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Thinking about the last time some of your food got thrown away, can you tell me what it was and what happened?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Um... last week, I think Thursday, I threw out half a bag of spinach. It had gone slimy at the bottom, you know that wet stage. And a pepper, a red one, that had gone wrinkly. Actually, I might have kept the pepper. No, I binned it."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you tell me more about the spinach, from when you bought it?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "So I bought it, I think the Sunday before, in a big shop at Lidl. I had this idea that I'd eat healthier that week, so I got spinach, peppers, a courgette, some chicken thighs. I used some spinach on the Monday in pasta, just threw a handful in. Then Tuesday I had a late lecture until like eight and I just had toast. Wednesday someone in the flat ordered pizza and I went halves with them. By Thursday I opened the bag and it was gone. So I didn't really forget about it. I knew it was there, I just didn't get round to using it."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What happened with the other things from that shop?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "The chicken I cooked on the Monday as well, actually, because it had the shortest date. I cooked all of it on the hob, and I ate maybe half and put the rest in a tub. I ate that on Thursday with rice. The courgette... I think it's still in there? I'd have to check. Probably not great by now."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "You mentioned you'd have to check. How do you usually know what food you have at home at the moment?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Honestly, I just open the fridge and look. Or I try to remember while I'm on the bus. But the shelf gets messy because stuff gets pushed to the back, and sometimes my flatmates' stuff ends up on my shelf, so I'm not always sure what's mine. Like last week I thought I had eggs, and when I got home it turned out the eggs were Jake's and mine were already finished."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What happened then?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I'd planned egg fried rice, so I just did plain rice with soy sauce and some frozen peas. The peas might also have been someone else's, to be honest. It was fine, but kind of sad."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How much effort would you say goes into keeping track of what you have?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Not much, if I'm honest. I don't write anything down. Once I tried a note on my phone, like a list of what's in the cupboard, but I stopped updating it after about two days. It's more just a feeling, like 'I think I have pasta and a tin of tomatoes.' Cupboard stuff I usually know because it doesn't change. It's the fridge stuff that I lose track of."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you think of a recent weeknight when you cooked for yourself? Walk me through that evening."
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yeah, so... Monday this week. I had a lecture until six, then I went to the library for a bit, so I got home around seven-thirty. I was hungry, but also pretty tired. I opened the fridge and I had some mince that was on its last day, half an onion, and some cheese. And I had pasta in the cupboard. So I did like a basic bolognese with a tin of tomatoes."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How much time did you have, or feel like you had, that evening?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I didn't have anything else on, so technically loads of time. But in my head I wanted to be eating within half an hour, max. If something says 45 minutes I just won't do it on a weeknight. That evening it took maybe 35 minutes because I had to wait for one of my flatmates to finish using the two good rings."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Tell me more about waiting for the hob."
+    },
+    {
+     "speaker": "Participant",
+     "text": "It happens a lot, around seven to eight especially, everyone gets home at the same time. So I stood there scrolling on my phone for about ten minutes. I could have used the bad ring, but it takes forever to boil pasta water on it. So you kind of work around what's free. Sometimes I'll just do something in the microwave instead, like a jacket potato, because the microwave is usually free."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "And in terms of energy that evening, how were you feeling?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Tired. Not exhausted, but I didn't want to think. I think that's why I did bolognese, because I've made it a hundred times, I don't need to look anything up. If I'd had to look up a recipe I probably would have given up and had cereal or something."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you think of a recent evening where you ended up ordering food instead of cooking? What happened?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yeah, last Wednesday, the pizza one I mentioned. I got home and I had... I think I had the spinach, some peppers, eggs, maybe? And rice. So I could have made something. But my flatmate Sara was in the kitchen and said she was ordering from Domino's, there was a deal on, two for one or something, and asked if I wanted to go halves. And I was just like, yes. It came to about eight pounds for me."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What tipped it for you?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Mainly that I didn't have to decide anything. I looked in the fridge and I had stuff, but none of it was obviously a meal, you know? Like I had ingredients but not a plan. And then someone offers pizza and it's sorted. Also it was a bit social, we ate it in the living room. But then afterwards I felt a bit bad, because eight pounds is like two days of food for me, and that's when the spinach went off."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Is that a common pattern, or was that evening unusual?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Pretty common, to be honest. It's usually on days when I'm in uni late. If I get home before six I'll cook, nearly always. After eight, it's like fifty-fifty. And if it's after a long day and someone else is ordering, I'll basically always say yes. I try to keep it to once a week, but some weeks it's twice, or three times around deadlines."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Moving on a little. Can you think of a recent time you had something that was near or past its date? How did you decide what to do with it?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "The mince on Monday, actually. It said use by Monday, so that's why I cooked it. If it had been Tuesday, I don't know. With meat I'm a bit more careful, I'd probably smell it and if it was fine I'd still cook it, but I'd feel a bit nervous. Last term I got ill once and I'm still not sure if it was the chicken, so I'm more careful with chicken."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "And with other kinds of food?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yoghurt and cheese I totally ignore the dates. I had a yoghurt last week that was like four days past and it was fine. Bread, if there's no mould, it's fine, and if there's a small bit of mould I sometimes just cut it off. I know you're not supposed to. Milk I smell. Veg I just look at it. If it's floppy I'll still use it if I'm cooking it, but if it's slimy, like the spinach, it's gone."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you give an example of when you weren't sure?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Hmm. Hummus, I think, a couple of weeks ago. It was open for I don't know how long, maybe a week? The date on the lid was still fine, but it says eat within three days of opening, and I couldn't remember when I'd opened it. It looked fine and smelled fine, so I ate a bit, but then I got paranoid and threw the rest away. So I kind of wasted it anyway."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Is there anything else about cooking, food at home, or that week we've been talking about that you think is worth mentioning?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Um... maybe just that the big shop thing doesn't really work for me. I always buy for the person I want to be that week, not the person I actually am, if that makes sense. So I'll buy all this fresh stuff on Sunday and by Thursday I'm eating toast. Oh, and the shared fridge thing is a big deal. Half my problems are that I can't see what's mine. That's it, I think."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "That's really helpful. Thank you so much for your time and for sharing all of that."
+    },
+    {
+     "speaker": "Participant",
+     "text": "No worries, it was fine. Kind of made me realise how much spinach I've thrown away, actually."
+    }
+   ]
+  },
+  {
+   "participant": "P2 (SIMULATED AI participant, fictional and anonymous): 34, office worker, lives with a partner who works shifts. Shops once a week for two, cooks most evenings, plans change when the partner finishes late. Phone always at hand.",
+   "transcript": [
+    {
+     "speaker": "Interviewer",
+     "text": "Thanks for taking part. This should take about twenty minutes. There are no right or wrong answers. I'm interested in what actually happened on recent days. To start, can you tell me a bit about your household and your kitchen?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Sure. It's me and my partner in a two-bedroom flat. I work in an office, nine to half five-ish. My partner works shifts at the hospital, so it's earlies, lates, sometimes nights, and it changes every week. The kitchen's small. Two-ring hob plus two more if you count the back ones, but one of those is a bit broken, it only goes on high. Oven, microwave, a slow cooker we got as a wedding present that we've used maybe... four times? Oh, and an air fryer, that one gets used a lot."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Who usually does the cooking?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Mostly me during the week, because I'm home at a predictable time. Weekends it's more fifty-fifty, or we just get something."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Thinking about the last time food was thrown away at home, can you tell me what that was and what happened?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yeah, that was literally Sunday. I cleared out the fridge before the weekly shop and binned half a bag of spinach that had gone slimy, and a pack of chicken thighs. The chicken really annoyed me."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Tell me more about the chicken."
+    },
+    {
+     "speaker": "Participant",
+     "text": "So I bought it the Sunday before, planning to do a tray bake on the Wednesday. Then on Wednesday my partner texted around four saying they'd been asked to stay on, wouldn't be home till ten. And I just... didn't want to do a whole tray bake for myself. So I had toast and eggs. I thought I'd do it Thursday, but Thursday we had leftovers of something else, and then Friday we went out. By the weekend the date had gone past and it smelled a bit off, so in the bin it went."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "And the spinach?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Honestly, the spinach is every week. I buy a big bag because I think I'll have it with things, and I use a handful, and then I forget it's in the drawer at the bottom. I don't even see it. It's kind of a running joke now."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How do you know what food you have at home right now?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Mm. Mostly I just... open the fridge and look? Before the shop I'll look in the fridge and the cupboard and write a list on my phone, in the notes app. But it's not like a proper record. I don't keep track of what we use during the week."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you walk me through the last time you made that list?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Sunday morning, same day as the clear-out. I stood with the fridge door open and typed things like 'milk, eggs, onions?' with a question mark because I couldn't see if there were onions in the cupboard and I was too lazy to walk over. Then at the shop I bought onions anyway. And when I got home we had, like, four onions already. So now we have loads of onions. [laughs]"
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How much effort would you say goes into keeping track of what's at home?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Not much, if I'm honest, and that's probably the problem. It's maybe five minutes on Sunday. During the week, it's whatever I remember. Sometimes I'm on the bus home and I'm trying to picture the fridge, like, is there still half a pepper? And I genuinely don't know. Sometimes I'll text my partner 'are we out of milk' and they don't know either because they've been at work."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Let's think about a recent weeknight when you cooked your own food. Which evening was it?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Monday. Yesterday, actually."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "When you were deciding what to eat that evening, how much time and energy did you have?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I got in about six. My partner was on a late, so home around half nine, ten. Energy was... low-ish. Monday's always a long day, lots of meetings. I'd say I wanted something done in half an hour, max. But also I wanted to save some for them, because they'd come in starving and there's nothing at the hospital at that time."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What happened next?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I stood in the kitchen with my coat still on, looking in the fridge. We'd just done the shop, so there was stuff. I saw the mince and I thought, okay, mince needs using in a couple of days. And I had those onions, obviously. So I did a quick chilli. Onion, mince, a tin of tomatoes, a tin of kidney beans, spices. Rice in the microwave pouch because I couldn't be bothered with a pan of rice."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Which equipment did you actually use?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "One big pan on the hob, the good front ring, and the microwave for the rice. I thought about doing it in the slow cooker but obviously that's no good when you start at six. And I kept it in the pan with the lid on so my partner could heat it up later."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "You mentioned it needed to be ready in about half an hour. Did that affect what you chose?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yeah, a lot. There was a squash in the veg drawer that I'd bought to roast, but that's forty-five minutes in the oven at least, and I didn't want to wait. So the squash is still there. It'll probably be fine for a while, squashes last. I think."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Thinking of a recent evening when you considered ordering food or eating out instead of cooking, can you tell me about that?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Last Thursday. My partner had an early, so they were home before me for once, and they were knackered. I came in and they were already on the sofa scrolling a delivery app. I looked in the fridge and there was stuff, there was the chicken, actually, the one that ended up in the bin. But I didn't really want to start cooking at seven, and the tray bake's an hour."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What tipped the decision?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Honestly, the fact that they already had the app open with a basket going. [laughs] It felt like the decision had sort of been made. And I was tired too. If I'd had something I could make in fifteen minutes I think I'd have argued for cooking, because it's like twenty-five quid for two, which adds up. But I couldn't think of anything quick off the top of my head, so we ordered Thai."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How did you feel about it afterwards?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Fine in the moment. Bit guilty the next day when I saw the chicken. Like, I paid for food twice that night, basically."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How do you decide whether food near or past its date is still okay to eat?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Depends what it is. Meat and fish I'm quite strict with, if it's past the use-by I won't risk it, especially chicken. That's what happened Sunday. Yoghurt, cheese, bread, I just look and smell. If the bread hasn't got mould it's toast. My partner is much more relaxed than me. They'll eat yoghurt a week past the date. We've had a few, not arguments, but debates about it."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you give an example of one of those debates?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "A couple of weeks ago, a pot of houmous. It said use within three days of opening and neither of us could remember when we opened it. I wanted to bin it, they ate it with crisps. They were fine. I still binned the rest though. [laughs] The problem is not knowing when things were opened, more than the printed date really."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Is there anything else about cooking or food at home that you think is relevant and we haven't talked about?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Hmm. Maybe just that the shift thing makes everything harder to plan. I can plan for two people on Sunday, but by Wednesday it's often one person, or one person eating at six and one at ten. So I either cook too much or I give up and have toast. I don't know, I don't really have a fix for it, it's just how the week goes."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "That's really helpful. Thank you for your time and for sharing those examples."
+    },
+    {
+     "speaker": "Participant",
+     "text": "No worries, it was quite nice to talk about, actually. Now I feel like I should go cook the squash."
+    }
+   ]
+  },
+  {
+   "participant": "P3 (SIMULATED, fictional and anonymous): 71, retired, lives alone, walks to the shops 2-3 times a week and buys small amounts. Experienced cook who knows many recipes by heart. Uses a smartphone for calls, messages and photos, finds small text and long step sequences hard, and wears reading glasses.",
+   "transcript": [
+    {
+     "speaker": "Interviewer",
+     "text": "Thank you for taking the time today. This is about how you handle food and cooking at home. There are no right or wrong answers, and I'm interested in what actually happened rather than what should happen. To start, could you tell me a bit about your household and your kitchen?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Well, it's just me now. My husband passed six years ago, so I'm alone in the flat. The kitchen is small but it has everything I need. A gas hob with four rings, though I only really use two. An oven I don't turn on much anymore, it heats the whole place for one little dish. A small fridge with a freezer on top. And my old pressure cooker, I've had that one for thirty-odd years."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Tell me more about how you get your food."
+    },
+    {
+     "speaker": "Participant",
+     "text": "I walk. There's a greengrocer about ten minutes away, a bakery, and the bigger market on Saturdays. I go two or three times a week and buy what fits in my bag, because I carry it all back and my knees aren't what they were. So it's never a big shop. Two tomatoes, a bunch of parsley, half a kilo of minced meat, that sort of thing."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Thinking about the last time food was thrown away at home, can you tell me what that food was and what happened to it between buying it and throwing it out?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Hmm. Let me think. I don't throw much away, I was raised not to. But... last week, yes. Spinach. A big bunch from the Saturday market. The man gave me a good price because it was the end of the day, so I took the whole bunch. It was too much for one person, really. I meant to make spinach with rice and yogurt on the Monday."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What happened next?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "On Monday my neighbour's daughter came by with soup, she does that sometimes, so I ate the soup. Tuesday I had leftover soup. And the spinach was in the bottom drawer of the fridge, wrapped in newspaper, and I just... didn't think of it. By Thursday, when I opened the drawer, half of it had gone slimy and dark. I picked through it and saved maybe a handful, put it in an omelette. The rest went in the bin."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "You said you didn't think of it. Can you say more about that?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "The bottom drawer, you see, I can't see into it without bending down, and with my glasses on top of my head half the time... Out of sight, out of mind. If it had been on the shelf at eye level I'd have remembered. Also I bought it because it was cheap, not because I had planned it. That's my own fault, I know better."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How do you know what food you have at home right now?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I just know. Mostly. I could tell you now: there's half a cabbage, some carrots, yogurt, cheese, eggs, a bit of the minced meat in the freezer. Dry things in the cupboard, lentils, bulgur, rice, tomato paste. Those I always have, I don't need to check. It's the fresh things that slip. Like the spinach."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How much effort goes into keeping track of it?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Not much effort, I suppose, but I do have a habit. Before I go out to the shops I open the fridge and look. Standing there with the door open, my late husband used to scold me for that, letting the cold out. Then I write a little list on the back of an envelope. In big letters, so I can read it without my glasses at the shop."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you give an example of a time that didn't work?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Oh, plenty. Last month I bought eggs twice in one week. I had ten at home already and didn't look in the egg box, I just assumed. So I made a lot of menemen that week, eggs with tomatoes and peppers. Nothing wasted that time, but I was a bit tired of eggs. And yogurt, I buy yogurt and find there's already an open one at the back. That happens."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Now I'd like to think about a recent weeknight when you cooked for yourself. Which evening was the last one?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yesterday. Monday. I made red lentil soup and had it with bread."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Take me through that evening. How much time and energy did you have when you were deciding what to eat?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Time, I have plenty of time, I'm retired. Energy is the thing. In the morning I'd been to the health centre for my blood test, and then I walked to the pharmacy, so by five o'clock my legs were tired. I didn't want to stand at the hob for an hour. Some days I'll happily make stuffed peppers, all the filling and everything, but not yesterday. So I thought, lentil soup. Onion, carrot, lentils, a spoon of paste, water, done. Twenty-five minutes and most of it it just cooks by itself and I sit down."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Which equipment did you use?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "One pot on the small ring. And the hand blender, the stick one, to make it smooth. My grandson bought me that, I like it, saves pushing it through the sieve. I didn't use the oven, I never use the oven for just me on a weekday. I warmed the bread in the pan, dry, no oil."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How did you decide on lentil soup rather than something else?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Partly the tiredness, partly because I had the carrots and they were getting a bit soft, bendy, you know. Better to put them in a soup than let them go. And I always have lentils. I didn't look anything up, I've made it a thousand times. I don't measure, I just know by the look."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Do you ever look up what to cook?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Rarely. Once my granddaughter sent me a video on the phone, some pasta thing with mushrooms. I tried to watch it but it was very fast and the writing on the screen was tiny, and then it went to another video by itself. I gave up. I called her instead and she told me on the phone. That worked better. Mostly I cook what my mother cooked."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Thinking about a recent evening, how did you choose between cooking and ordering food or eating out?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I don't order. I've never ordered on the phone, the apps, I mean. My son put one on there once, but it asks for so many things, address, card, choose this, choose that. I don't trust giving the card number to the phone either. So no."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Was there a recent evening when you didn't cook your own food?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yes, actually, two weeks ago, a Thursday. It was raining heavily and I'd run out of bread and didn't want to go out. I had no energy to cook anything properly either, I had a bit of a cold. So I ate bread... no, wait, I had no bread. I had crackers with cheese and some olives and a glass of tea. That was dinner. Not proper, but enough. Then on the Friday I went down to the little lokanta on the corner at lunchtime and had a plate of beans with rice. That's my eating out, maybe once in two weeks. It's cheap and the owner knows me."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What tipped the decision that Thursday?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "The rain, mainly. And feeling unwell. If I'd felt well I'd have made something from the cupboard, bulgur pilaf or something. But when you're on your own and you feel poorly, cooking a proper meal for one person feels like... why bother, you know? It's different when there's someone to feed."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How do you decide whether food near or past its date is still okay to eat?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Honestly, I don't look at the dates much. The writing is so small, I'd need my glasses and a good light. I go by my nose and my eyes. If the yogurt smells sour in a bad way, or there's anything fuzzy on top, it goes. If it's just a bit sharp, I use it for cooking, in a sauce or with the soup."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you give an example of a recent time you had to decide?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Last week, the minced meat. I'd bought it on the Tuesday and hadn't used it by Friday. It was in the fridge, not the freezer, I forgot to freeze half like I usually do. I opened it and smelled it, and it seemed alright, but it was a bit grey on the outside. I wasn't sure. With meat I'm more careful, at my age a stomach upset is no joke. In the end I cooked it very well, made it into a sauce with tomatoes for macaroni, and I was fine. But I did worry a little. With meat I sometimes ask the butcher how long it keeps, and he says two days, but I don't always remember which day I bought it."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How do you usually remember which day you bought something?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I don't, really, that's the trouble. Sometimes I write the day on the paper with a pen, but not always. The receipts I throw away at the shop. I try to remember by what else I did that day. Tuesday was market day, so it was Tuesday. Something like that."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Is there anything else about cooking or food at home that you'd like to tell me?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Only that cooking for one is the hard part. Recipes are all for four or six people. I halve everything in my head, but then I still have half a cabbage sitting there for a week. And I miss cooking for the family. When they come on Sundays I make a big table and nothing is thrown away, they take the leftovers home in boxes. It's the weekdays that are the problem."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "That's everything I wanted to ask. Thank you very much for sharing all of this with me, it's been really helpful."
+    },
+    {
+     "speaker": "Participant",
+     "text": "You're welcome, dear. I hope I wasn't too much of a chatterbox. Good luck with your studies."
+    }
+   ]
+  },
+  {
+   "participant": "P4 (SIMULATED participant, AI-generated persona): 27, works in a design studio, environmentally motivated, buys local/seasonal food, uses food-rescue surprise-bag apps, confident with apps, busy",
+   "transcript": [
+    {
+     "speaker": "Interviewer",
+     "text": "Thanks for taking part. This is a simulated session for a university course, and there are no right or wrong answers. I'm interested in how you actually deal with food at home on normal weeknights. To start, could you tell me a bit about who you live with and what your kitchen is like?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Sure. I live with my partner in a one-bedroom flat. The kitchen is small, like a galley thing along one wall. We've got a two-ring induction hob, an oven that's honestly a bit unreliable, it runs hot, a microwave, and a rice cooker my partner brought with him. One decent knife, maybe two. The fridge is the under-counter kind, so it fills up fast."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Who usually does the food shopping and cooking?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Mostly me for shopping, because I go to the Saturday market near us. Cooking is kind of whoever gets home first. He works shifts sometimes so it's not really a fixed thing. Some weeks I cook four nights, some weeks it's like one and the rest is... improvisation."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Let's think about the last time some food got thrown away at home. Can you tell me what it was and what happened to it?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Oh, that's easy, unfortunately. Last week, I think Thursday, I threw out half a bag of salad leaves and a bunch of chard. Well, most of the chard. It had gone slimy at the bottom of the drawer."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Tell me more about how the chard ended up there."
+    },
+    {
+     "speaker": "Participant",
+     "text": "So I bought it at the market on Saturday, it looked amazing, really fresh, and I had this idea I'd do a chard and white bean thing during the week. Then on Sunday I got a surprise bag from a bakery-slash-deli through one of those rescue apps, and it had a lot of stuff in it, like a quiche, some roasted veg, bread. So we ate that Sunday and Monday because it doesn't last. And then the chard just kind of... moved to the back of my mind. And physically to the back of the drawer, because I put the yoghurts in front of it."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What happened next, between Monday and Thursday?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Tuesday I had a late deadline, I got home around half eight, so we just did pasta with a jar of pesto. Wednesday I think I had leftovers at work and we had toast in the evening, which is a bit sad. And Thursday I opened the drawer looking for something else and found it. The salad too, which I'd bought for lunches and never made the lunches. I felt pretty bad, honestly, because the whole reason I go to the market is to not waste stuff. It's a bit ironic."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "You mentioned feeling bad. Can you say a bit more about that moment?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yeah, it's like... I care about this, I'm the person at work who tells people about the surprise bag apps. And then I'm putting a whole bunch of greens in the compost. At least we have a compost bin from the council, so I tell myself that's something. But it's not really the point, right? I paid for it, someone grew it. I think the surprise bag sort of caused it, which is funny because that's me rescuing food and then wasting other food."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How do you know what food you have at home right now?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Um. Mostly I just... know? Roughly. Like I could tell you we have eggs, rice, some tins of chickpeas, onions, probably a lemon. But the details are fuzzy. I don't know how many eggs. I definitely don't know what's at the very back of the fridge. The freezer is a total mystery, there are things in there wrapped in foil with no label."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you give me an example of a time that fuzziness showed up?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Last week, actually same week, I bought another jar of tahini because I thought we were out, and then I found the old one behind the oil. So now we have two open. And with my partner, he'll eat something and not say, so I'll plan a meal around, like, the feta, and the feta's gone. That happens a lot."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How much effort goes into keeping track, if any?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Honestly not much. I tried a whiteboard on the fridge once. It lasted maybe two weeks. It got out of date really quickly and then nobody trusted it, so nobody updated it. Now I sometimes take a photo of the fridge before I go to the market so I can look at it while I'm shopping. That's about it. I use a shared shopping list app with him, but that's for what we need, not what we have. I'm good with apps, I just don't have the patience to type in every carrot."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Let's go to a specific recent weeknight when you were deciding what to eat. Can you pick one, maybe the most recent one you remember well?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yesterday, Monday. I can do yesterday."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Walk me through it. What time did you get home and what was going on?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I left the studio around seven, got home about quarter to eight. I was tired, we'd had a client review that went long. My partner was on a late shift so it was just me. I remember standing in the kitchen with my coat still on, opening the fridge and just kind of staring."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What did you see when you opened it?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Some leeks from Saturday, half a block of cheddar, eggs, a courgette that was getting a bit soft, yoghurt, and a container of rice from Sunday. And a bag of mushrooms that I knew I had to use, they were going a bit wet."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How much time and energy did you feel you had at that point?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Time, technically plenty, I had the whole evening. Energy, like zero. I didn't want to do anything with more than one pan. And I didn't want to chop a lot. Leeks need washing properly, they're full of grit, and I just couldn't face it. I think if it was under fifteen minutes of actual effort I'd do it, more than that, no."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "And which equipment did you actually use or consider?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I thought about the oven for the leeks, like roasting them, but the oven takes ages to heat and, as I said, it's unreliable. So that was out. I ended up using one frying pan and the microwave for the rice. I did a kind of fried rice with the mushrooms, the courgette and an egg. Soy sauce. It was fine. Good, actually. The leeks are still in the fridge."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "How did you come up with fried rice?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Hmm. I think I saw the rice and thought, okay, rice plus whatever's dying. It's my default for that, I do it maybe once a week. I didn't look anything up. I sometimes search recipes by ingredient, but the results are always like, an hour-long thing with twelve ingredients, half of which I don't have. So I just went with what I know."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Did you think about ordering in or eating out that evening?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Yes, for sure. When I was on the bus I had the delivery app open. I was scrolling. There's a Vietnamese place we like."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "What tipped the decision?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "A few things. One, the delivery fee plus the minimum order when it's just me is annoying, it was going to be like eighteen euros for one bowl. Two, I'd ordered on Friday already and felt a bit guilty about it, the packaging and everything. And three, honestly, I knew the mushrooms would go off if I didn't use them. If the fridge had been empty I'd have ordered, no question. It was the mushrooms that saved me, kind of."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you think of a recent evening when it went the other way?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Friday. Same kind of situation, both of us tired, and we had stuff, we had the chard situation going on, actually no, that was gone by then. We had potatoes and some veg. But it was Friday, we wanted something nice, and neither of us could think of anything good to make with what we had. It felt like the effort wasn't worth it for something mediocre. So we ordered. I think when I can't picture the meal quickly, I give up."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Let's talk about dates. How do you decide whether food that's near or past its date is still okay to eat?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "I'm pretty relaxed about it, maybe more than my partner. For yoghurt, cheese, eggs, I mostly ignore the date and smell or look. Cheese, if there's a bit of mould on hard cheese I cut it off. Eggs I sometimes do the water test, you know, if it floats. With the surprise bags, a lot of it is already on the date, that's the point, so I'm used to it."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Is there anything you're more careful with?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Meat and fish, definitely, but we don't eat much meat. Chicken I'd throw out if it's past the date, I don't take risks with that. And cooked leftovers, I'm never really sure. Like the Sunday rice I used yesterday, I did hesitate, because I remember reading something about rice being risky. I think it was one day, so I went for it. But if it had been three days I'm not sure what I'd have done. Probably binned it and felt bad."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "Can you remember a specific time you weren't sure and how you decided?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "A couple of weeks ago there was hummus, opened, and I genuinely didn't know when we'd opened it. No date on the lid obviously because the date is for unopened. It looked okay, smelled okay, but my partner said no. We argued a little bit, like jokingly. In the end we threw it out, because neither of us could remember. It's the not-knowing-when-we-opened-it that's the problem, not the date on the pack."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "We're nearly at the end. Is there anything else about cooking or food at home on weeknights that we haven't talked about but you think matters?"
+    },
+    {
+     "speaker": "Participant",
+     "text": "Maybe just that there's a gap between the person who shops on Saturday and the person who comes home on Tuesday. Saturday me is really optimistic, buys beautiful leeks and chard and plans these meals. Tuesday me wants something in fifteen minutes with one pan. I don't think I've ever fully accepted that they're the same person. That's probably where most of the waste comes from, if I'm honest."
+    },
+    {
+     "speaker": "Interviewer",
+     "text": "That's really helpful. Thank you for your time and for sharing those examples."
+    },
+    {
+     "speaker": "Participant",
+     "text": "No problem. Now I feel like I need to go deal with the leeks."
+    }
+   ]
+  }
+ ],
+ "cardsort": [
+  {
+   "participant": "C1 - 19, first-year student in university halls; shared kitchen with microwave and kettle, mini-fridge in room (SIMULATED participant)",
+   "think_aloud": [
+    "Ok so first I'm just putting all the 'what's in my fridge' ones together, like My food at home, Food in the freezer... wait, I don't even really have a freezer, it's like a tiny ice box bit in the mini-fridge. Still goes there I guess.",
+    "Food that expires soon and Days left for each item feel like the same thing honestly? Like that's the bit where it yells at you that the milk's going off. Putting them together.",
+    "Use-by or best-before? hmm. Is that a setting or like a little explainer thing? I never know the difference tbh, I just sniff it. Putting it with the expiring stuff for now.",
+    "Scan groceries and Add fresh food or leftovers are both 'putting stuff in', so they go together. Mark food as used kind of too? Like you're updating your list. Yeah moving it there.",
+    "Leftovers after cooking... I first had it with Add fresh food or leftovers but it says 'after cooking' so maybe it's part of the cooking bit? Ugh. Moving it to cooking, actually no, leaving it there. Ok no, cooking. Final.",
+    "Meal ideas from my food, Recipe steps, Cooking mode with timer, Missing ingredient, Saved meals - that's the actual 'what do I make' section. Time I have tonight goes in too because like, it's about picking something quick.",
+    "My kitchen equipment - is that me telling it I only have a microwave and a kettle? Then it's more of a settings thing, about me. Putting it with Diet and allergies and My account.",
+    "Evening reminder is a notification so that's settings. Help and FAQ also kind of settings-ish, the boring stuff at the bottom of the menu.",
+    "Food and money saved... I don't know where that goes. It's like a stats page? It's not really anything else so it's on its own-ish. I'll put it in not sure."
+   ],
+   "groups": [
+    {
+     "name": "What's in my fridge",
+     "cards": [
+      "My food at home",
+      "Food in the freezer"
+     ]
+    },
+    {
+     "name": "Stuff going off",
+     "cards": [
+      "Food that expires soon",
+      "Days left for each item",
+      "Use-by or best-before?"
+     ]
+    },
+    {
+     "name": "Putting food in / updating",
+     "cards": [
+      "Scan groceries",
+      "Add fresh food or leftovers",
+      "Mark food as used"
+     ]
+    },
+    {
+     "name": "What to cook",
+     "cards": [
+      "Meal ideas from my food",
+      "Time I have tonight",
+      "Recipe steps",
+      "Missing ingredient",
+      "Cooking mode with timer",
+      "Saved meals",
+      "Leftovers after cooking"
+     ]
+    },
+    {
+     "name": "Me and settings",
+     "cards": [
+      "My account",
+      "My kitchen equipment",
+      "Diet and allergies",
+      "Evening reminder",
+      "Help and FAQ"
+     ]
+    },
+    {
+     "name": "Not sure",
+     "cards": [
+      "Food and money saved"
+     ]
+    }
+   ],
+   "unsure_cards": [
+    "Use-by or best-before?",
+    "Leftovers after cooking",
+    "My kitchen equipment",
+    "Food and money saved",
+    "Mark food as used",
+    "Food in the freezer"
+   ]
+  },
+  {
+   "participant": "C2 (SIMULATED) - 34, office worker, lives with a partner who works shifts; weekly shop for two, cooks most evenings, plans change when partner finishes late",
+   "think_aloud": [
+    "OK, first thing I look for is 'what have we actually got', so 'My food at home', 'Food in the freezer' and 'Food that expires soon' go together. That's basically my fridge.",
+    "'Days left for each item'... that's the same thing really, it goes with the expiring stuff. Fine, it's all one pile.",
+    "Adding stuff, so 'Scan groceries' and 'Add fresh food or leftovers'. Wait, 'Mark food as used' is kind of the opposite, but it's still me updating the list, so it goes here too.",
+    "'Leftovers after cooking', hmm. I put it with adding food first, then moved it to the cooking pile, because you'd see it after you cook, right? Not 100% sure.",
+    "Tonight's dinner is the pile I'd actually use: 'Meal ideas from my food', 'Time I have tonight', 'Missing ingredient'. When my partner texts that they're late I just want something quick.",
+    "'My kitchen equipment', is that for tonight or settings? I only set it up once, so... settings. Actually no, it decides what I can cook. Leaving it with tonight's dinner.",
+    "'Recipe steps' and 'Cooking mode with timer' are obviously me standing at the stove. 'Saved meals' I almost put there too, but it's more like favourites, so tonight's dinner.",
+    "'Use-by or best-before?' I honestly don't know if that's a setting or a little info thing. I'll stick it with help, it sounds like something I'd look up.",
+    "'Food and money saved' doesn't really fit anywhere. It's like a stats screen, nice to see once a month. Own group.",
+    "Settings stuff at the end: account, diet and allergies, evening reminder. The reminder is something I'd switch on once and then forget about."
+   ],
+   "groups": [
+    {
+     "name": "What's in my fridge",
+     "cards": [
+      "My food at home",
+      "Food in the freezer",
+      "Food that expires soon",
+      "Days left for each item"
+     ]
+    },
+    {
+     "name": "Putting food in / taking it out",
+     "cards": [
+      "Scan groceries",
+      "Add fresh food or leftovers",
+      "Mark food as used"
+     ]
+    },
+    {
+     "name": "What do we eat tonight",
+     "cards": [
+      "Meal ideas from my food",
+      "Time I have tonight",
+      "Missing ingredient",
+      "My kitchen equipment",
+      "Saved meals"
+     ]
+    },
+    {
+     "name": "Actually cooking",
+     "cards": [
+      "Recipe steps",
+      "Cooking mode with timer",
+      "Leftovers after cooking"
+     ]
+    },
+    {
+     "name": "How am I doing",
+     "cards": [
+      "Food and money saved"
+     ]
+    },
+    {
+     "name": "Settings, me",
+     "cards": [
+      "My account",
+      "Diet and allergies",
+      "Evening reminder"
+     ]
+    },
+    {
+     "name": "Help / info",
+     "cards": [
+      "Help and FAQ",
+      "Use-by or best-before?"
+     ]
+    }
+   ],
+   "unsure_cards": [
+    "Leftovers after cooking",
+    "My kitchen equipment",
+    "Use-by or best-before?",
+    "Saved meals",
+    "Mark food as used",
+    "Evening reminder"
+   ]
+  },
+  {
+   "participant": "C3 (SIMULATED) - 71, retired, lives alone, shops on foot in small amounts 2-3 times a week, experienced cook, uses phone for calls/messages/photos, wears reading glasses",
+   "think_aloud": [
+    "Wait, let me get my glasses on. Some of these cards have very small writing.",
+    "Well, the food I have in the cupboard and the fridge, that goes together. 'My food at home', 'Food in the freezer'. I don't have much in the freezer, mostly soup I made.",
+    "'Food that expires soon' and 'Days left for each item'. Those are the same thing to me, really. I just look at the date on the packet. I'll put them together with 'Use-by or best-before?'... my daughter always tells me best-before is not so strict.",
+    "'Scan groceries'. Scan with what, the phone? I wouldn't do that at the shop, it's too fiddly. I'll put it with adding food, I suppose that's what it means.",
+    "'Recipe steps', 'Cooking mode with timer'... I don't need recipe steps, I know my dishes. But a timer is useful, I always forget the oven. I'll put them under cooking.",
+    "'Time I have tonight'. I have plenty of time, I'm retired! I nearly put this in the don't-know pile. No, I'll leave it with meal ideas, it's about what to cook.",
+    "'Missing ingredient' I first put with cooking, then moved it to shopping-ish, with meal ideas. If something's missing I just walk to the shop tomorrow.",
+    "'Leftovers after cooking'. Is that the same as 'Add fresh food or leftovers'? I put it with my food at home, because the leftovers go back in the fridge.",
+    "'Food and money saved' - that's like a little report, isn't it? I don't know where that goes. And 'Evening reminder', I don't like the phone ringing at me in the evening. I'll put those to the side with settings things.",
+    "'My account', 'Help and FAQ', 'Diet and allergies' - that's the personal bits, the paperwork, like a form at the doctor's."
+   ],
+   "groups": [
+    {
+     "name": "What I have in the kitchen",
+     "cards": [
+      "My food at home",
+      "Food in the freezer",
+      "Add fresh food or leftovers",
+      "Scan groceries",
+      "Leftovers after cooking",
+      "Mark food as used",
+      "My kitchen equipment"
+     ]
+    },
+    {
+     "name": "Dates - what needs eating first",
+     "cards": [
+      "Food that expires soon",
+      "Days left for each item",
+      "Use-by or best-before?"
+     ]
+    },
+    {
+     "name": "What to cook today",
+     "cards": [
+      "Meal ideas from my food",
+      "Time I have tonight",
+      "Missing ingredient",
+      "Saved meals"
+     ]
+    },
+    {
+     "name": "While I'm cooking",
+     "cards": [
+      "Recipe steps",
+      "Cooking mode with timer"
+     ]
+    },
+    {
+     "name": "My details and help",
+     "cards": [
+      "My account",
+      "Diet and allergies",
+      "Help and FAQ"
+     ]
+    },
+    {
+     "name": "Not sure what these are for",
+     "cards": [
+      "Food and money saved",
+      "Evening reminder"
+     ]
+    }
+   ],
+   "unsure_cards": [
+    "Scan groceries",
+    "Time I have tonight",
+    "Missing ingredient",
+    "Leftovers after cooking",
+    "My kitchen equipment",
+    "Food and money saved",
+    "Evening reminder",
+    "Saved meals"
+   ]
+  }
+ ],
+ "dotvote": [
+  {
+   "voter": "V1 (simulated participant: CS classmate in the same UX course, cooks rarely)",
+   "dots": [
+    {
+     "idea": 4,
+     "dots": 2,
+     "reason": "Honestly the reason I order delivery is that I open the fridge and have no idea what to make, so three meals I can make right now with what's there would actually stop me tapping the takeaway app."
+    },
+    {
+     "idea": 2,
+     "dots": 1,
+     "reason": "I forget stuff exists until it smells, so one ping around 7pm saying 'your chicken goes off tomorrow' would get me before I've already ordered."
+    },
+    {
+     "idea": 5,
+     "dots": 1,
+     "reason": "I basically only use a microwave and one pan, and most recipe apps assume I've got an oven and an hour, so hiding those recipes would save me from giving up straight away."
+    }
+   ]
+  },
+  {
+   "voter": "V2 (simulated participant: business student, shares a flat, UX classmate)",
+   "dots": [
+    {
+     "idea": 4,
+     "dots": 2,
+     "reason": "Honestly, the real reason I order food is I open the fridge, see random stuff and have no clue what to make in 20 minutes, so if it just gave me three things I can make right now without going to the shop, I'd actually cook."
+    },
+    {
+     "idea": 1,
+     "dots": 1,
+     "reason": "Half the time I only find the spinach once it's already slimy, so having the 3 things about to go off right there when I open the app is basically the whole point."
+    },
+    {
+     "idea": 6,
+     "dots": 1,
+     "reason": "I'm a numbers person, so if it showed me 'this is 15 minutes, one pan, and you save about 9 euros versus the burger place', that would actually make me put the phone down and cook."
+    }
+   ]
+  },
+  {
+   "voter": "V3 (SIMULATED participant) - biology student in the same UX course, careful cook who hates wasting food",
+   "dots": [
+    {
+     "idea": 1,
+     "dots": 2,
+     "reason": "Honestly most of my waste is stuff I just forgot about, like half a pepper or yoghurt I bought for one recipe, so seeing '2 days left' right when I open the app is the bit that would actually save it."
+    },
+    {
+     "idea": 4,
+     "dots": 1,
+     "reason": "Knowing what's going off doesn't help if I still have to think of a meal at 8pm, and if it says I'd need to buy more stuff I'll just order food anyway, so 'nothing to buy' matters a lot."
+    },
+    {
+     "idea": 9,
+     "dots": 1,
+     "reason": "Leftovers are the worst for me because I put them in a tub, push it to the back and find it a week later, so having them added automatically with a date covers something I always forget."
+    }
+   ]
+  }
+ ],
+ "trial": null
+}

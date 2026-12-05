@@ -1,0 +1,7 @@
+{"cmd": "start", "screen": "01_home", "t": "20:11:43"}
+{"cmd": "tap", "label": "Microwave + pan v", "frm": "01_home", "to": "99", "result": "Now showing", "t": "20:11:50"}
+{"cmd": "tap", "label": "Go back", "frm": "99", "to": "01_home", "result": "Now showing", "t": "20:11:53"}
+{"cmd": "tap", "label": "Find a meal with these", "frm": "01_home", "to": "02_meals", "result": "Now showing", "t": "20:11:56"}
+{"cmd": "tap", "label": "Spinach & yogurt pasta", "frm": "02_meals", "to": "03_recipe", "result": "Now showing", "t": "20:12:04"}
+{"cmd": "tap", "label": "Start cooking", "frm": "03_recipe", "to": "05_done", "result": "Now showing", "t": "20:12:09"}
+{"cmd": "tap", "label": "No leftovers", "frm": "05_done", "to": "01_home", "result": "Now showing", "t": "20:12:15"}

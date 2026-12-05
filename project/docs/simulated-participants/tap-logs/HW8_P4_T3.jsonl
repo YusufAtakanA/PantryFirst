@@ -1,0 +1,2 @@
+{"cmd": "start", "screen": "03b_error", "t": "20:17:45"}
+{"cmd": "tap", "label": "Cook without yogurt", "frm": "03b_error", "to": "05_done", "result": "Now showing", "t": "20:17:49"}

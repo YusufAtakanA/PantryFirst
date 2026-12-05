@@ -1,0 +1,3 @@
+{"cmd": "start", "screen": "03b_error", "t": "20:50:26"}
+{"cmd": "tap", "label": "Cook without yogurt", "frm": "03b_error", "to": "05b_done_without", "result": "Now showing", "t": "20:50:31"}
+{"cmd": "tap", "label": "No leftovers", "frm": "05b_done_without", "to": "01a2_after_without", "result": "Now showing", "t": "20:50:38"}

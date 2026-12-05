@@ -1,0 +1,2 @@
+{"cmd": "start", "screen": "01_home", "t": "20:49:29"}
+{"cmd": "tap", "label": "Spinach", "frm": "01_home", "to": "01_home", "result": "Nothing happens. (The screen stays the same.)", "t": "20:49:36"}

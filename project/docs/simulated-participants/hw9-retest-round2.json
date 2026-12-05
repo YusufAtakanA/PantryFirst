@@ -1,0 +1,990 @@
+{
+ "sessions": [
+  {
+   "id": "P5",
+   "key": "student",
+   "run": {
+    "tasks": [
+     {
+      "task": "T1 Find which food to eat first and how long it has left",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "Okay, Tonight, and there is a 'Use first' list. Spinach is at the top, '1 day left', then yogurt and chicken with 2 days. So spinach first. I don't think I need to tap anything.",
+        "action": "none (read the screen)",
+        "result": "Answer visible on the home screen"
+       }
+      ],
+      "believes_done": true,
+      "answer": "Spinach needs eating first, it has 1 day left (use-by Tue 18 Nov); yogurt and chicken have 2 days. I know it because the 'Use first' list on the Tonight screen is sorted with the shortest time on top and each item has a 'days left' label. (Simulated participant.)"
+     },
+     {
+      "task": "T2 Tuesday, 30 min, hob and one pan, no microwave: choose a meal and take it through to the end",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "My microwave is broken, but it says 'Microwave + pan' under 'Tonight I have'. That's wrong for me tonight, so I'll tap it to change.",
+        "action": "tap 'Microwave + pan'",
+        "result": "Opened the 'Tonight I have' time and equipment screen"
+       },
+       {
+        "screen": "01c_time_equipment",
+        "think_aloud": "30 min is already selected, good. Hob, One pan and Microwave are dark with ticks. I have no microwave so I untick it.",
+        "action": "tap 'Microwave'",
+        "result": "Microwave unticked; button now says 'Show meals (2)'"
+       },
+       {
+        "screen": "01c2_microwave_off",
+        "think_aloud": "Fine, the button went from 3 to 2 meals, so it filtered. Show meals.",
+        "action": "tap 'Show meals (2)'",
+        "result": "List of 2 meals"
+       },
+       {
+        "screen": "02c_meals_no_microwave",
+        "think_aloud": "Two meals. Pasta with spinach and yogurt, nothing to buy, 25 min. The wrap needs tortillas that I do not have. Pasta it is.",
+        "action": "tap 'Spinach & yogurt pasta'",
+        "result": "Recipe page opened"
+       },
+       {
+        "screen": "03_recipe",
+        "think_aloud": "It lists my spinach, yogurt and pasta and the steps. Looks doable. Start cooking.",
+        "action": "tap 'Start cooking'",
+        "result": "Step 1 of 5 with a timer"
+       },
+       {
+        "screen": "03c_cooking",
+        "think_aloud": "Step 1 boil pasta. In real life I would go through the steps, but here I just want to finish, so I tap 'I have finished cooking'.",
+        "action": "tap 'I have finished cooking'",
+        "result": "Meal done screen"
+       },
+       {
+        "screen": "05_done",
+        "think_aloud": "It says I used spinach, yogurt and pasta. It asks about leftovers: it is one portion and I cook for one, so no leftovers.",
+        "action": "tap 'No leftovers'",
+        "result": "Back on Tonight, toast says 'Spinach, yogurt and pasta marked as used.' Use first list now only has chicken."
+       }
+      ],
+      "believes_done": true,
+      "answer": "Spinach, yogurt and pasta got used. Yes, the app knows: the message at the bottom says they were marked as used, and spinach and yogurt disappeared from the Use first list, only chicken is left. (Small oddity: the chip on Tonight went back to 'Microwave + pan'.)"
+     },
+     {
+      "task": "T3 Open recipe with expired yogurt warning, take it to the end",
+      "steps": [
+       {
+        "screen": "03b_error",
+        "think_aloud": "Red box: the yogurt is past its date, do not eat it, they took it out and marked it thrown away, and the meal still works. OK, I do not want to risk it. 'Cook without yogurt' seems the easiest.",
+        "action": "tap 'Cook without yogurt'",
+        "result": "Meal done screen"
+       },
+       {
+        "screen": "05b_done_without",
+        "think_aloud": "It says I used spinach and pasta and the yogurt was thrown away. Savings counted without the yogurt. Leftovers question, I will say none.",
+        "action": "tap 'No leftovers'",
+        "result": "Tonight screen with toast: 'Spinach and pasta marked as used. Yogurt thrown away.'"
+       }
+      ],
+      "believes_done": true,
+      "answer": "Yes, it is safe: the old yogurt was taken out of the meal, so only spinach (1 day left) and pasta are used. The app has the yogurt on record as thrown away because it was past its use-by date, and it is not counted in the money saved."
+     },
+     {
+      "task": "T4 Make sure the app knows about the new pot of natural yogurt",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "I want to add something I bought. Bottom bar has 'Add food', I tap that.",
+        "action": "tap 'Add food'",
+        "result": "Add food screen with scan tab"
+       },
+       {
+        "screen": "04_addfood",
+        "think_aloud": "It already recognised Natural yogurt 500 g with use-by 21 Nov, fridge. That looks right, so 'Add to my food'.",
+        "action": "tap 'Add to my food'",
+        "result": "Back to Tonight, 'See all my food' now says 13 items, toast 'Natural yogurt added (use-by 21 Nov).'"
+       }
+      ],
+      "believes_done": true,
+      "answer": "4 out of 5. The message says 'Natural yogurt added (use-by 21 Nov)' and the food count went from 12 to 13. I am not a full 5 because I did not open My food to see it in the list, and the old yogurt entry still shows on Tonight with 19 Nov, which looks confusing."
+     }
+    ],
+    "sus": [
+     4,
+     2,
+     4,
+     1,
+     4,
+     2,
+     4,
+     2,
+     4,
+     1
+    ],
+    "hardest_moment": "Changing the equipment on the home screen: the chip said 'Microwave + pan' and I had to guess it was tappable and that the microwave could be unticked on the next screen. Also, after finishing the meal the chip reset to 'Microwave + pan', and the old yogurt entry still showing on Tonight after I added a new one was slightly confusing. (Simulated participant, not real user data.)"
+   },
+   "obs": {
+    "participant": "P5 (AI-SIMULATED participant, not a real user; 23, master student, shared flat with hob, one pan, broken microwave, cooks for one, busy with thesis). They/them.",
+    "criteria": [
+     {
+      "criterion": "C1 (F1 fix): after T3 says yogurt is unsafe AND that the app records it as thrown away / not used, with no contradiction noticed on Done screen",
+      "met": "yes",
+      "evidence": "Log: 03b_error -> tap 'Cook without yogurt' -> 05b_done_without -> 'No leftovers' -> 01a2_after_without. Quote: 'the yogurt is past its date, do not eat it'; on Done: 'I used spinach and pasta and the yogurt was thrown away'; answer: 'The app has the yogurt on record as thrown away ... not counted in the money saved.' No contradiction mentioned. Caveat: the log cannot show what they saw on screen; this rests on the think-aloud."
+     },
+     {
+      "criterion": "C2 (F2 fix): in T2 switches microwave off in the app (01c2_microwave_off) and reaches meal list without microwave meal (02c_meals_no_microwave)",
+      "met": "yes",
+      "evidence": "Log T2: tap 'Microwave' 01c_time_equipment -> 01c2_microwave_off at 20:49:46, then tap 'Show meals (2)' -> 02c_meals_no_microwave at 20:49:53. Quote: 'the button went from 3 to 2 meals, so it filtered.' The app filtered, not the person. Caveat: discoverability of the chip was weak (see hardest moment)."
+     },
+     {
+      "criterion": "C3 (F3 fix): after T4 rates certainty that yogurt is saved 4 or 5 and names the confirmation message or updated count as reason",
+      "met": "yes",
+      "evidence": "Rating 4 of 5. Quote: 'The message says Natural yogurt added (use-by 21 Nov) and the food count went from 12 to 13.' Log: 04_addfood -> 'Add to my food' -> 01d_added. Held back from 5 because they did not open My food and the old yogurt row (19 Nov) was still on Tonight."
+     },
+     {
+      "criterion": "C4 (F5 fix): in T1 names spinach and 1 day left (or Tue 18 Nov) and does not report trouble reading small text",
+      "met": "yes",
+      "evidence": "Answer: 'Spinach needs eating first, it has 1 day left (use-by Tue 18 Nov)'. Think-aloud: 'Spinach is at the top, 1 day left'. No mention of small text anywhere, and hardest-moment answer does not name legibility. Log: 0 taps, answer read straight off 01_home."
+     },
+     {
+      "criterion": "T2 main-task success: reaches Tonight after cooking via a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "Log ends at 01a_after after 'Spinach & yogurt pasta' (25 min, nothing to buy, fits 30 min and hob + pan). Toast: 'Spinach, yogurt and pasta marked as used.' Use first list then only has chicken. Caveat: cooking steps were skipped via 'I have finished cooking' (prototype shortcut)."
+     }
+    ],
+    "metrics": [
+     {
+      "task": "T1 Find which food to eat first and how long it has left",
+      "success": "yes",
+      "taps": 0,
+      "seconds": 9,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T2 Tuesday, 30 min, hob + one pan, no microwave: choose meal and take it to the end",
+      "success": "yes",
+      "taps": 7,
+      "seconds": 43,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T3 Open recipe with expired yogurt warning, take it to the end",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 17,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T4 Make sure the app knows about the new pot of natural yogurt",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 14,
+      "wrong_or_dead_end_taps": 0
+     }
+    ],
+    "notes": [
+     {
+      "task": "T1",
+      "observation": "Read the answer off the home screen with no taps; named spinach, 1 day left, and the use-by date.",
+      "quote": "Spinach is at the top, '1 day left', then yogurt and chicken with 2 days. So spinach first. I don't think I need to tap anything.",
+      "interpretation": "The sorted Use first list with a days-left label works (F5 fix holds). Time of 9s is derived from the next task's start timestamp, because T1 has no tap events."
+     },
+     {
+      "task": "T2",
+      "observation": "The participant noticed the equipment chip was wrong, tapped it, unticked Microwave, and the count changed from 3 to 2.",
+      "quote": "My microwave is broken, but it says 'Microwave + pan' under 'Tonight I have'. That's wrong for me tonight, so I'll tap it to change.",
+      "interpretation": "The chip made the wrong default visible, but only because it displayed the assumption. The 'Show meals (2)' count gave feedback that the filter worked, so F2 is resolved in the sense that the app does the filtering."
+     },
+     {
+      "task": "T2",
+      "observation": "After the meal was marked done, the Tonight chip reverted to 'Microwave + pan'. The participant noticed it and called it a small oddity.",
+      "quote": "Small oddity: the chip on Tonight went back to 'Microwave + pan'.",
+      "interpretation": "Equipment choice is not remembered after a meal. For this participant, whose microwave is broken for a week, the app asserts something false again. Low harm in the task, but it will recur for a persistent real-life situation."
+     },
+     {
+      "task": "T3",
+      "observation": "Participant picked 'Cook without yogurt' and stated that the yogurt was thrown away and not counted in savings.",
+      "quote": "It says I used spinach and pasta and the yogurt was thrown away. Savings counted without the yogurt.",
+      "interpretation": "The Done screen and the warning now agree (F1 fix works). The choice was driven by ease ('seems the easiest'), not by comparing options, so this tests comprehension but not decision-making."
+     },
+     {
+      "task": "T4",
+      "observation": "Participant relied on the confirmation toast and count change, scored 4, and did not open My food.",
+      "quote": "The message says 'Natural yogurt added (use-by 21 Nov)' and the food count went from 12 to 13.",
+      "interpretation": "The toast and count give enough certainty for 4 (F3 fix works), but not 5. Nothing in the flow invites a check of the list, so certainty depends on a transient toast."
+     },
+     {
+      "task": "T4",
+      "observation": "Old yogurt entry (19 Nov) still shows on Tonight after the new pot (21 Nov) was added.",
+      "quote": "The old yogurt entry still shows on Tonight with 19 Nov, which looks confusing.",
+      "interpretation": "Two yogurt entries with different dates leave the participant unsure which one the app will suggest. This is the reason they did not give a 5. It is a new issue, not one of the F1-F5 fixes."
+     }
+    ],
+    "new_problems": [
+     "Equipment chip 'Microwave + pan' is not obviously tappable; participant had to guess it opens the time/equipment screen (their hardest moment).",
+     "Equipment chip resets to 'Microwave + pan' after finishing a meal, so a persistent condition (broken microwave) is forgotten.",
+     "After adding the new natural yogurt, the old yogurt entry (19 Nov) remains on Tonight with no sign of which entry the app will use; it caused doubt and cost the 5 rating.",
+     "No prompt after Add to my food to verify the item in My food; certainty rests on a short-lived toast and a count.",
+     "T3 offers a one-tap 'Cook without yogurt' that was chosen for convenience; no evidence participant considered alternatives such as swapping in the new yogurt.",
+     "Method limits: participant is AI-simulated, so findings do not substitute for real users. T2 skipped the cooking steps via 'I have finished cooking'. T1 time is inferred, as there are no tap events."
+    ],
+    "sus_score": 80
+   }
+  },
+  {
+   "id": "P6",
+   "key": "couple",
+   "run": {
+    "tasks": [
+     {
+      "task": "T1 find which food to eat first and time left",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "Top says Tonight, then Use first with spinach, yogurt, chicken. Each has a grey tag like '1 day left'. That's what I need.",
+        "action": "No tap needed",
+        "result": "Read the list directly from the home screen."
+       }
+      ],
+      "believes_done": true,
+      "answer": "The Use first list on the home screen: spinach 1 day left, natural yogurt 2 days left, chicken breast 2 days left. The app works it out from the use-by dates it shows under each name."
+     },
+     {
+      "task": "T2 30 min, hob + one pan, no microwave; cook and finish",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "It says Microwave + pan but the teenager has the microwave. That chip looks changeable, so I'll tap it.",
+        "action": "tap 'Microwave + pan v'",
+        "result": "Opened 'Tonight I have' (01c_time_equipment)."
+       },
+       {
+        "screen": "01c_time_equipment",
+        "think_aloud": "30 min is already selected, Hob, One pan and Microwave are dark with ticks. I'll untick Microwave.",
+        "action": "tap 'Microwave'",
+        "result": "Microwave unticked; button now says Show meals (2)."
+       },
+       {
+        "screen": "01c2_microwave_off",
+        "think_aloud": "Good, it dropped from 3 to 2 meals, so it is working.",
+        "action": "tap 'Show meals (2)'",
+        "result": "Meals for tonight list (02c)."
+       },
+       {
+        "screen": "02c_meals_no_microwave",
+        "think_aloud": "Pasta says nothing to buy; the wrap needs tortillas I don't have. Pasta it is.",
+        "action": "tap 'Spinach & yogurt pasta'",
+        "result": "Recipe screen (03_recipe)."
+       },
+       {
+        "screen": "03_recipe",
+        "think_aloud": "It uses spinach, yogurt, pasta, all in date. Looks fine, start.",
+        "action": "tap 'Start cooking'",
+        "result": "Step 1 of 5 screen."
+       },
+       {
+        "screen": "03c_cooking",
+        "think_aloud": "I would normally cook with the steps, but for this test I just want to get to the end. 'I have finished cooking'.",
+        "action": "tap 'I have finished cooking'",
+        "result": "Meal done screen (05_done)."
+       },
+       {
+        "screen": "05_done",
+        "think_aloud": "It lists what I used. Leftovers question; the teen will finish it, so no leftovers.",
+        "action": "tap 'No leftovers'",
+        "result": "Back to Tonight with banner 'Spinach, yogurt and pasta marked as used' with Undo; Use first list now only chicken."
+       }
+      ],
+      "believes_done": true,
+      "answer": "Spinach, natural yogurt and pasta got used. Yes, the app knows: the banner said they were marked as used and the Use first list now shows only chicken."
+     },
+     {
+      "task": "T3 error screen: yogurt past use-by",
+      "steps": [
+       {
+        "screen": "03b_error",
+        "think_aloud": "Red box: yogurt is past its date, do not eat it, they removed it and the meal still works. Fine by me. Two buttons; I'll take 'Cook without yogurt'.",
+        "action": "tap 'Cook without yogurt'",
+        "result": "Meal done screen saying yogurt was thrown away (05b)."
+       },
+       {
+        "screen": "05b_done_without",
+        "think_aloud": "It says I used spinach and pasta and yogurt was thrown away, savings smaller. Leftovers: none.",
+        "action": "tap 'No leftovers'",
+        "result": "Home with banner 'Spinach and pasta marked as used. Yogurt thrown away.' and Undo."
+       }
+      ],
+      "believes_done": true,
+      "answer": "Yes, safe: the yogurt was taken out, and the rest (spinach, pasta) is in date. The app has the yogurt on record as thrown away because it was past its use-by date, and it is not counted in the savings."
+     },
+     {
+      "task": "T4 add a new pot of natural yogurt",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "I want to add food, so the bottom tab 'Add food'.",
+        "action": "tap 'Add food'",
+        "result": "Add food screen with Scan tab (04_addfood)."
+       },
+       {
+        "screen": "04_addfood",
+        "think_aloud": "It already recognised Natural yogurt 500 g, use-by 21 Nov, Fridge. That's my pot. Tap Add to my food.",
+        "action": "tap 'Add to my food'",
+        "result": "Home with banner 'Natural yogurt added (use-by 21 Nov)' and Undo; count now 13 items."
+       }
+      ],
+      "believes_done": true,
+      "answer": "5 out of 5 sure: the banner said Natural yogurt added with the date, and the food count went from 12 to 13. Slight doubt only because I did not actually scan my own pot and did not check the date matched the lid."
+     }
+    ],
+    "sus": [
+     4,
+     2,
+     4,
+     1,
+     4,
+     1,
+     4,
+     1,
+     4,
+     1
+    ],
+    "hardest_moment": "Working out how to switch off the microwave in T2, because the only hint was the 'Microwave + pan' chip on the home screen and I had to guess it was tappable. After that, the rest was clear. Also, the step-by-step cooking screen was skipped, so the real cooking experience was not tested."
+   },
+   "obs": {
+    "participant": "P6 (AI-SIMULATED participant, not a real person): 41, teacher, lives with a partner and a teenager, weekly big shop, microwave in use tonight, decides dinner in a hurry. They/them.",
+    "criteria": [
+     {
+      "criterion": "C1 (F1): after T3 says yogurt is unsafe AND that the app records it as thrown away / not used, with no contradiction noticed on Done screen",
+      "met": "yes",
+      "evidence": "Log: 03b_error -> tap 'Cook without yogurt' -> 05b_done_without -> 01a2_after_without. Quotes: 'yogurt is past its date, do not eat it' and 'The app has the yogurt on record as thrown away because it was past its use-by date, and it is not counted in the savings.' They read 05b as 'yogurt was thrown away, savings smaller' and raised no contradiction."
+     },
+     {
+      "criterion": "C2 (F2): in T2 switches microwave off in the app (01c2_microwave_off) and reaches meal list without microwave meal (02c_meals_no_microwave)",
+      "met": "yes",
+      "evidence": "Log T2: 01_home -> tap 'Microwave + pan v' -> 01c_time_equipment -> tap 'Microwave' -> 01c2_microwave_off -> tap 'Show meals (2)' -> 02c_meals_no_microwave. Quote: 'it dropped from 3 to 2 meals, so it is working.' The app filtered, not the person. Caveat: the entry point was found by guessing the chip was tappable."
+     },
+     {
+      "criterion": "C3 (F3): after T4 rates certainty 4 or 5 and names the confirmation message (or updated count) as reason",
+      "met": "yes",
+      "evidence": "Log T4: 01_home -> 04_addfood -> 01d_added. Answer: '5 out of 5 sure: the banner said Natural yogurt added with the date, and the food count went from 12 to 13.' Both the banner and the count are named. Minor doubt only because the scan was simulated and the lid date was not compared."
+     },
+     {
+      "criterion": "C4 (F5): in T1 names spinach and 1 day left (or Tue 18 Nov) and does NOT report trouble reading small text",
+      "met": "yes",
+      "evidence": "Log T1: start on 01_home, zero taps. Answer: 'spinach 1 day left, natural yogurt 2 days left, chicken breast 2 days left.' Think-aloud: 'Each has a grey tag like 1 day left. That's what I need.' No legibility complaint."
+     },
+     {
+      "criterion": "T2 main-task success: reaches Tonight screen after cooking via a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "Log T2 ends at 01a_after after 'Spinach & yogurt pasta' -> 03_recipe -> 03c_cooking -> 05_done -> 'No leftovers'. Banner 'Spinach, yogurt and pasta marked as used'; Use first now shows only chicken. Meal came from the no-microwave list. Caveat: the cooking steps were skipped with a single tap."
+     }
+    ],
+    "metrics": [
+     {
+      "task": "T1 find which food to eat first and how long is left",
+      "success": "yes",
+      "taps": 0,
+      "seconds": 7,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T2 30 min, hob + one pan, no microwave; cook and finish",
+      "success": "yes",
+      "taps": 7,
+      "seconds": 42,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T3 error screen: yogurt past use-by, is it safe and what does the app record",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 12,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T4 add a new pot of natural yogurt and confirm it is saved",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 14,
+      "wrong_or_dead_end_taps": 0
+     }
+    ],
+    "notes": [
+     {
+      "task": "T1",
+      "observation": "No taps. Participant read all three Use first items with their day counts straight off the home screen. Log shows only the start entry, so the 7 s is the gap to T2 start.",
+      "quote": "Each has a grey tag like '1 day left'. That's what I need.",
+      "interpretation": "The F5 fix (larger, clearer day tags) works: the answer was immediate and complete. Time is an upper bound from log timestamps, not a measured read time."
+     },
+     {
+      "task": "T2",
+      "observation": "Participant did not know how to switch off the microwave. They guessed the 'Microwave + pan' chip was tappable, then unticked Microwave. The log shows the full path with no wrong taps.",
+      "quote": "That chip looks changeable, so I'll tap it.",
+      "interpretation": "The F2 fix works once the settings are open, since the list dropped from 3 meals to 2 and the microwave meal was gone. Finding the entry point depends on a guess at an unlabelled chip, which is a discoverability risk (a simulated participant who already knew what to look for may overstate it)."
+     },
+     {
+      "task": "T2",
+      "observation": "The participant skipped the step-by-step cooking screen with one tap and said so. After 'No leftovers', the banner and the Use first list updated.",
+      "quote": "I would normally cook with the steps, but for this test I just want to get to the end.",
+      "interpretation": "The 5-step cooking experience was not exercised in round 2, so nothing here supports or contradicts it. The Tonight update was visible and understood."
+     },
+     {
+      "task": "T3",
+      "observation": "Participant read the red error box, chose 'Cook without yogurt', and on the Done screen correctly said the yogurt was thrown away and savings were smaller. They did not report any inconsistency between the screens.",
+      "quote": "It says I used spinach and pasta and yogurt was thrown away, savings smaller.",
+      "interpretation": "The F1 fix removes the earlier contradiction: safety message, Done screen and records agree, and the participant's account matches the app's."
+     },
+     {
+      "task": "T4",
+      "observation": "Participant tapped Add food, accepted the pre-recognised Natural yogurt entry, and was sure it was saved. They cited the banner and the count going from 12 to 13.",
+      "quote": "5 out of 5 sure: the banner said Natural yogurt added with the date, and the food count went from 12 to 13.",
+      "interpretation": "The F3 fix works: banner with date plus a visible count change gives clear confirmation. The date check against the lid was not done because the scan was simulated."
+     },
+     {
+      "task": "Overall",
+      "observation": "SUS items were 4,2,4,1,4,1,4,1,4,1. The participant named the microwave chip as the hardest moment.",
+      "quote": "Working out how to switch off the microwave in T2, because the only hint was the 'Microwave + pan' chip on the home screen and I had to guess it was tappable.",
+      "interpretation": "SUS 85 is a high usability score. All four round-2 fixes held, and the one remaining friction is affordance, not comprehension."
+     }
+    ],
+    "new_problems": [
+     "The 'Microwave + pan v' chip on Home is the only route to change equipment, and it was found only by guessing it was tappable (hardest moment). Add a clearer affordance (a 'Change' label or a button-style chip).",
+     "The step-by-step cooking screen (03c_cooking) was skipped, so it was not tested in round 2.",
+     "T4 used a pre-recognised scan result. Real scanning, a wrong match, and checking the use-by date against the lid were not exercised.",
+     "T1 had no taps, so the log gives no read-time measure. The 7 s is the gap between task starts.",
+     "The participant is AI-simulated, so SUS and certainty ratings are indicative and may overstate ease. A confirmation round with real users is needed.",
+     "T2 'No leftovers' was chosen without the leftover flow being exercised, so that flow remains untested."
+    ],
+    "sus_score": 85
+   }
+  },
+  {
+   "id": "P7",
+   "key": "older",
+   "run": {
+    "tasks": [
+     {
+      "task": "T1: find which food needs eating first and how long it has left",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "Right, 'Tonight'. There's a heading 'Use first' with three boxes. Spinach, '1 day left', yogurt and chicken '2 days left'. That's what I was after, no need to poke about. Spinach is top, so it goes first.",
+        "action": "No tap needed; read the screen",
+        "result": "Same screen; Use first list read: Spinach 1 day left (use-by Tue 18 Nov), yogurt 2 days left, chicken 2 days left"
+       }
+      ],
+      "believes_done": true,
+      "answer": "It's under 'Use first' on the front page. Spinach has 1 day left, the yogurt and the chicken have 2 days each, and each box shows the use-by date, so I can check it against the date on the pack. I'd still look at the real packet myself, though."
+     },
+     {
+      "task": "T2: Tuesday evening, 30 min, hob and one pan, no microwave; decide and take it through to the end",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "It says 'Microwave + pan' but I have no microwave tonight. That little box with the arrow must be where I change it.",
+        "action": "tap 'Microwave + pan'",
+        "result": "Screen 'Tonight I have' with time and equipment chips; Hob, One pan and Microwave all ticked; button says Show meals (3)"
+       },
+       {
+        "screen": "01c_time_equipment",
+        "think_aloud": "Dark ones with a tick are switched on. Microwave is ticked and I haven't got one, so I'll tap it to switch it off. Hob and pan stay, 30 minutes is right.",
+        "action": "tap 'Microwave'",
+        "result": "Microwave chip turns white; button now says Show meals (2)"
+       },
+       {
+        "screen": "01c2_microwave_off",
+        "think_aloud": "Good, it went from 3 to 2 meals, so it has taken notice. Now show me them.",
+        "action": "tap 'Show meals (2)'",
+        "result": "Meals for tonight: Spinach & yogurt pasta (nothing to buy) and Chicken & spinach wrap (missing tortilla wraps)"
+       },
+       {
+        "screen": "02c_meals_no_microwave",
+        "think_aloud": "The wrap needs tortillas I haven't got, I'm not going to the shop at this hour. Pasta says nothing to buy. Yogurt in pasta sounds odd to me but it's using what's going off, so I'll look.",
+        "action": "tap 'Spinach & yogurt pasta'",
+        "result": "Recipe page: uses spinach, yogurt, pasta; 5 steps; Start cooking button"
+       },
+       {
+        "screen": "03_recipe",
+        "think_aloud": "Boil pasta, wilt the spinach, stir yogurt in off the heat. Fine, simple enough, one pan. The writing is a bit small but I can read it. Start cooking.",
+        "action": "tap 'Start cooking'",
+        "result": "Step 1 of 5, Boil the pasta, 10:00 timer box, Next step and I have finished cooking buttons"
+       },
+       {
+        "screen": "03c_cooking",
+        "think_aloud": "I would cook it for real now. Pretend I've done the cooking and eaten it, so I tap that I have finished.",
+        "action": "tap 'I have finished cooking'",
+        "result": "'Meal done!' screen: used spinach, yogurt and pasta, 1,200 HUF saved, asks about leftovers"
+       },
+       {
+        "screen": "05_done",
+        "think_aloud": "It's one portion and I live alone, I'll eat it all. No leftovers. I don't want to be told to keep it three days.",
+        "action": "tap 'No leftovers'",
+        "result": "Back to Tonight; message 'Spinach, yogurt and pasta marked as used' with Undo; Use first list now only has chicken"
+       }
+      ],
+      "believes_done": true,
+      "answer": "Spinach, the yogurt and the pasta got used. Yes, the app knows: a black message at the bottom said they were marked as used, and the Use first list now only shows the chicken. One odd thing, it still says 'Microwave + pan' on the front page, so it forgot I'd said no microwave."
+     },
+     {
+      "task": "T3: open a recipe showing a past-use-by warning and take it to the end",
+      "steps": [
+       {
+        "screen": "03b_error",
+        "think_aloud": "Red box. Yogurt is past its date, 'Do not eat it'. Good, that's what I'd want to hear. It says it has already taken the yogurt out and thrown it away, which I'm a bit annoyed about, it decided for me, but it is the right call for old yogurt. Spinach and pasta are fine. I'll cook without the yogurt.",
+        "action": "tap 'Cook without yogurt'",
+        "result": "'Meal done!' screen: you used spinach and pasta, yogurt thrown away (past use-by), 700 HUF saved, leftovers question"
+       },
+       {
+        "screen": "05b_done_without",
+        "think_aloud": "It says again the yogurt was thrown away and that it isn't counted in the savings. Honest of it. One portion, no leftovers.",
+        "action": "tap 'No leftovers'",
+        "result": "Back to Tonight; message 'Spinach and pasta marked as used. Yogurt thrown away.' with Undo; chicken still in Use first"
+       }
+      ],
+      "believes_done": true,
+      "answer": "Spinach and pasta are fine, I used them, and the chicken still has 2 days left. The yogurt was past its date so it is not safe, and the app has it on record as thrown away, not eaten. I would still go and check my fridge for the actual pot and bin it myself."
+     },
+     {
+      "task": "T4: make sure the app knows about a new pot of natural yogurt",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "Nothing here says add. At the bottom there is 'Add food', that must be it.",
+        "action": "tap 'Add food'",
+        "result": "Add food screen with Scan / Tap common items tabs; already shows 'Recognised: Natural yogurt, 500 g', use-by 21 Nov from barcode database, Add to my food button"
+       },
+       {
+        "screen": "04_addfood",
+        "think_aloud": "It has already found a natural yogurt 500 g, and a date of 21 Nov from some database. I would rather read the date off the pot, but this is the same product and I can change the date if needed. I'll press the green button.",
+        "action": "tap 'Add to my food'",
+        "result": "Back on Tonight, black message 'Natural yogurt added (use-by 21 Nov)' with Undo; food count 12 to 13"
+       }
+      ],
+      "believes_done": true,
+      "answer": "4 out of 5. A message said Natural yogurt added with the date, and the count went from 12 to 13. I took off a point because the old yogurt, with the earlier date, is still shown in the Use first list, so I can't see my new pot, and I did not check the date against the real pot."
+     }
+    ],
+    "sus": [
+     3,
+     2,
+     4,
+     2,
+     4,
+     2,
+     3,
+     2,
+     3,
+     2
+    ],
+    "hardest_moment": "Changing the equipment for tonight. The front page still said 'Microwave + pan' and I had to guess that this little box was a button. Once I was in, the ticks made it easy. It also forgot my choice afterwards, and after adding the new yogurt I could not see it in the list. I was a bit uneasy that the app threw the old yogurt away by itself and took its use-by date from a database instead of the pot."
+   },
+   "obs": {
+    "participant": "P7 (AI-SIMULATED participant, not a real person; 68, retired bus driver, lives alone, careful about food safety, distrusts apps that decide for you; round-2 retest, they/them)",
+    "criteria": [
+     {
+      "criterion": "C1 (F1): after T3 says yogurt is unsafe AND that the app records it as thrown away / not used, with no contradiction noticed on the Done screen",
+      "met": "yes",
+      "evidence": "Log: 03b_error -> Cook without yogurt -> 05b_done_without -> 01a2_after_without (2 taps, no detours). Answer: 'The yogurt was past its date so it is not safe, and the app has it on record as thrown away, not eaten.' On the Done screen they read 'it says again the yogurt was thrown away and that it isn't counted in the savings. Honest of it.' No contradiction noticed. Caveat: they were annoyed the app threw it away on its own ('it decided for me')."
+     },
+     {
+      "criterion": "C2 (F2): in T2 switches microwave off in the app and reaches the meal list without the microwave meal",
+      "met": "yes",
+      "evidence": "Log: 01_home -> 01c_time_equipment -> tap 'Microwave' -> 01c2_microwave_off -> 'Show meals (2)' -> 02c_meals_no_microwave. Count fell 3 to 2 and they said 'it has taken notice'. The app filtered, not the person. Caveat: they had to guess the 'Microwave + pan' box was a button."
+     },
+     {
+      "criterion": "C3 (F3): after T4 rates certainty the yogurt is saved 4 or 5 and names the confirmation message or updated count as the reason",
+      "met": "yes",
+      "evidence": "Rating '4 out of 5'. Reason named: 'A message said Natural yogurt added with the date, and the count went from 12 to 13.' Log: 04_addfood -> Add to my food -> 01d_added. They docked a point because the new pot is not visible in Use first and they did not check the date against the real pot."
+     },
+     {
+      "criterion": "C4 (F5): in T1 names spinach and 1 day left (or Tue 18 Nov) and does not report trouble reading small text",
+      "met": "yes",
+      "evidence": "T1 answer: 'Spinach has 1 day left ... each box shows the use-by date', read as Tue 18 Nov, with no reading complaint in T1. Caveat: on the T2 recipe page they said 'The writing is a bit small but I can read it', so small text remains on another screen."
+     },
+     {
+      "criterion": "T2 main-task success: reaches Tonight after cooking via a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "Log reaches 01a_after via Spinach & yogurt pasta (one pan, no microwave, nothing to buy) in 7 taps, 44 s, 0 wrong taps. They saw 'Spinach, yogurt and pasta marked as used' and the Use first list showing only chicken."
+     }
+    ],
+    "metrics": [
+     {
+      "task": "T1: find what to eat first and how long it has left",
+      "success": "yes",
+      "taps": 0,
+      "seconds": 7,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T2: Tuesday, 30 min, hob + one pan, no microwave; decide and cook to end",
+      "success": "yes",
+      "taps": 7,
+      "seconds": 44,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T3: recipe with past-use-by warning, take to end",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 14,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T4: make sure the app knows about the new natural yogurt",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 11,
+      "wrong_or_dead_end_taps": 0
+     }
+    ],
+    "notes": [
+     {
+      "task": "T1",
+      "observation": "Read Use first directly from the home screen without tapping; named spinach (1 day, Tue 18 Nov), yogurt and chicken (2 days). Log has only a start entry, so 7 s is the window to the next task start (upper bound).",
+      "quote": "That's what I was after, no need to poke about.",
+      "interpretation": "Home hierarchy and larger text work for the first-glance question. They still plan to check the real pack, so the app supports rather than replaces their judgment."
+     },
+     {
+      "task": "T2",
+      "observation": "Tapped the 'Microwave + pan' box on home, expecting it to be a control, and switched Microwave off; meals dropped from 3 to 2, and they took the no-shop pasta. 0 wrong taps.",
+      "quote": "That little box with the arrow must be where I change it.",
+      "interpretation": "The filter now works, but they had to guess the box was tappable. The chevron is a weak cue for this user."
+     },
+     {
+      "task": "T2",
+      "observation": "After finishing, the home page showed 'Microwave + pan' again although they had set no microwave.",
+      "quote": "it still says 'Microwave + pan' on the front page, so it forgot I'd said no microwave.",
+      "interpretation": "The equipment choice is not persisted or reflected, which erodes trust in the filter. This is a new problem from the fix."
+     },
+     {
+      "task": "T3",
+      "observation": "Read the red past-use-by box, accepted 'Cook without yogurt', and read that the yogurt was thrown away and not counted in savings. Correctly reported it as unsafe and recorded as discarded.",
+      "quote": "It decided for me, but it is the right call for old yogurt.",
+      "interpretation": "Done-screen wording now matches the app's behaviour (F1 resolved). Auto-discarding without asking still conflicts with this participant's distrust of apps that decide for them."
+     },
+     {
+      "task": "T4",
+      "observation": "Add food opened with 'Recognised: Natural yogurt, 500 g', use-by 21 Nov taken from a barcode database, and they pressed Add without checking the pot. Confirmation message and count 12 to 13 appeared.",
+      "quote": "I would rather read the date off the pot, but this is the same product and I can change the date if needed.",
+      "interpretation": "The confirmation drives their certainty (4/5, so F3 resolved). The pre-filled date from a database is a food-safety risk for a careful user who prefers the printed date."
+     },
+     {
+      "task": "T4",
+      "observation": "Back on Tonight, the old past-date yogurt was still in the Use first list and they could not see the new pot, so they docked one point.",
+      "quote": "I can't see my new pot.",
+      "interpretation": "The count confirms the add, but the list does not show the new item. A duplicate of the old and new yogurt is ambiguous."
+     }
+    ],
+    "new_problems": [
+     "Home chip still reads 'Microwave + pan' after the participant set no microwave: the equipment state is not persisted or shown.",
+     "The 'Microwave + pan' chip is not obviously tappable; the participant guessed it was a button (weak affordance).",
+     "The new yogurt is not visible after adding, and the old past-use-by yogurt still appears in Use first, which is ambiguous for duplicates.",
+     "The barcode database use-by date (21 Nov) is pre-filled and one tap accepts it; the participant did not verify it against the pot (food-safety risk).",
+     "The app silently auto-discards the past-date yogurt; the participant felt it decided for them, so there is no confirm or choice step.",
+     "Recipe step text is still slightly small for this participant ('a bit small but I can read it'), even though T1 text was fine.",
+     "Minor: the T1 timing has no end event in the log, so the 7 s figure is a gap estimate."
+    ],
+    "sus_score": 67.5
+   }
+  },
+  {
+   "id": "P8",
+   "key": "green",
+   "run": {
+    "tasks": [
+     {
+      "task": "T1 Find which food to eat first and how long it has left",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "Top of the screen says 'Use first' with three items and badges. Spinach 1 day left, yogurt 2 days, chicken 2 days. That is what I need. Let me tap spinach to see if it gives more detail.",
+        "action": "tap Spinach",
+        "result": "Nothing happens (card is not tappable)."
+       }
+      ],
+      "believes_done": true,
+      "answer": "Spinach needs eating first (1 day left, use-by Tue 18 Nov), then natural yogurt and chicken breast (2 days left, use-by Wed 19 Nov). I know because the Tonight screen has a Use first list with a days-left badge and use-by date on each item."
+     },
+     {
+      "task": "T2 Tuesday, 30 min, hob and one pan, no microwave: choose and cook a meal",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "The chip says 'Microwave + pan' but I have no microwave tonight. I'll tap it to change it.",
+        "action": "tap Microwave + pan",
+        "result": "Opens the 'Tonight I have' screen with time and equipment chips."
+       },
+       {
+        "screen": "01c_time_equipment",
+        "think_aloud": "30 min is already selected. Hob, One pan and Microwave are ticked. Microwave has to go off.",
+        "action": "tap Microwave",
+        "result": "Microwave is unticked and the button now says Show meals (2)."
+       },
+       {
+        "screen": "01c2_microwave_off",
+        "think_aloud": "Good, the count dropped from 3 to 2, so the filter works. Show the meals.",
+        "action": "tap Show meals (2)",
+        "result": "List of 2 meals."
+       },
+       {
+        "screen": "02c_meals_no_microwave",
+        "think_aloud": "Pasta uses spinach and yogurt, nothing to buy. The wrap needs tortillas I don't have. Pasta it is.",
+        "action": "tap Spinach & yogurt pasta",
+        "result": "Recipe screen."
+       },
+       {
+        "screen": "03_recipe",
+        "think_aloud": "It shows which of my foods it uses and the days left. Looks fine. Start cooking.",
+        "action": "tap Start cooking",
+        "result": "Step 1 of 5 screen with a timer."
+       },
+       {
+        "screen": "03c_cooking",
+        "think_aloud": "I'd normally click through the steps, but to save time I'll tap finished cooking.",
+        "action": "tap I have finished cooking",
+        "result": "Meal done screen."
+       },
+       {
+        "screen": "05_done",
+        "think_aloud": "It says I used spinach, yogurt and pasta and about 1,200 HUF saved. I wonder how 'about' is worked out, but fine. 1 portion recipe, so no leftovers.",
+        "action": "tap No leftovers",
+        "result": "Back to Tonight with a toast 'Spinach, yogurt and pasta marked as used. Undo'. Use first list now only shows chicken."
+       }
+      ],
+      "believes_done": true,
+      "answer": "Spinach, yogurt and pasta got used. Yes, the app knows: the toast said they were marked as used and the Use first list now only shows the chicken."
+     },
+     {
+      "task": "T3 Recipe shows an out-of-date yogurt warning",
+      "steps": [
+       {
+        "screen": "03b_error",
+        "think_aloud": "A red box says the yogurt is past its use-by date and not to eat it. It has been removed from the meal and marked as thrown away. Good that it is clear. Two options: cook without yogurt, or choose another meal. I'll cook without yogurt since the rest is fine.",
+        "action": "tap Cook without yogurt",
+        "result": "Meal done screen."
+       },
+       {
+        "screen": "05b_done_without",
+        "think_aloud": "It says I used spinach and pasta, yogurt thrown away, and the savings of 700 HUF do not count the yogurt. I like that, it is honest. No leftovers.",
+        "action": "tap No leftovers",
+        "result": "Back to Tonight with toast: 'Spinach and pasta marked as used. Yogurt thrown away. Undo'."
+       }
+      ],
+      "believes_done": true,
+      "answer": "Yes, it is safe, because the spoiled yogurt was taken out and I was told not to eat it. The app now has the yogurt recorded as thrown away (past its use-by date) and does not count it in the savings."
+     },
+     {
+      "task": "T4 Add a pot of natural yogurt",
+      "steps": [
+       {
+        "screen": "01_home",
+        "think_aloud": "Add food is in the bottom bar, so I'll go there.",
+        "action": "tap Add food",
+        "result": "Add food screen with scan tab."
+       },
+       {
+        "screen": "04_addfood",
+        "think_aloud": "It already recognised natural yogurt 500 g with use-by 21 Nov from the barcode database. The date comes from a database, not from my pot, so I'd want to check the lid, but there is an Edit date link. I'll add it.",
+        "action": "tap Add to my food",
+        "result": "Back to Tonight with toast 'Natural yogurt added (use-by 21 Nov). Undo'. Count went to 13 items."
+       }
+      ],
+      "believes_done": true,
+      "answer": "4 out of 5. The toast confirmed it was added with the date and the item count went from 12 to 13. I did not give it a full 5 because the Use first list still shows a yogurt with 19 Nov, so I cannot tell if it is the old pot or the new one, and I did not check the date on my real pot."
+     }
+    ],
+    "sus": [
+     4,
+     2,
+     4,
+     1,
+     4,
+     2,
+     5,
+     1,
+     4,
+     1
+    ],
+    "hardest_moment": "Adding the yogurt in task 4. The scanned date (21 Nov) came from a database rather than the pot, and afterwards the Use first list still showed yogurt with 19 Nov. I could not tell whether the new pot or the old one was being shown. A smaller point: the home chip still reads 'Microwave + pan' after I turned the microwave off."
+   },
+   "obs": {
+    "participant": "P8 (AI-SIMULATED participant, not a real person): 31, works for an NGO, eco-minded, logs food waste, uses food-rescue apps, quick and confident with apps, wants honest numbers. Round-2 retest, HW9. They/them.",
+    "criteria": [
+     {
+      "criterion": "C1 (F1 fix): after T3 says yogurt is unsafe AND that the app records it as thrown away / not used, with no contradiction noticed on the Done screen",
+      "met": "yes",
+      "evidence": "Log: 03b_error -> Cook without yogurt -> 05b_done_without -> 01a2_after_without. Answer: 'the spoiled yogurt was taken out and I was told not to eat it... recorded as thrown away... does not count it in the savings.' On the Done screen they said 'I like that, it is honest'. No contradiction reported."
+     },
+     {
+      "criterion": "C2 (F2 fix): in T2 switches the microwave off in the app and reaches the meal list without the microwave meal (app filters, not the person)",
+      "met": "yes",
+      "evidence": "Log path: 01_home -> 01c_time_equipment -> 01c2_microwave_off -> 02c_meals_no_microwave (tap 'Show meals (2)'). Quote: 'the count dropped from 3 to 2, so the filter works.'"
+     },
+     {
+      "criterion": "C3 (F3 fix): after T4 rates certainty the yogurt is saved 4 or 5 and names the confirmation message or updated count as the reason",
+      "met": "yes",
+      "evidence": "Rated 4 out of 5: 'The toast confirmed it was added with the date and the item count went from 12 to 13.' Log reaches 01d_added. Caveat: the 4 (not 5) is held back by the Use first list still showing yogurt 19 Nov."
+     },
+     {
+      "criterion": "C4 (F5 fix): in T1 names spinach and 1 day left (or Tue 18 Nov) and reports no trouble reading small text",
+      "met": "yes",
+      "evidence": "Answer: 'Spinach needs eating first (1 day left, use-by Tue 18 Nov)'. No legibility complaint in the think-aloud or hardest-moment answer."
+     },
+     {
+      "criterion": "T2 main-task success: reaches Tonight after cooking via a spinach meal that fits hob + one pan",
+      "met": "yes",
+      "evidence": "Log ends at 01a_after after 'Spinach & yogurt pasta' (spinach meal from the 2-meal no-microwave list). Spinach, yogurt and pasta marked as used; Use first now shows only chicken."
+     }
+    ],
+    "metrics": [
+     {
+      "task": "T1 Find which food to eat first and how long it has left",
+      "success": "yes",
+      "taps": 1,
+      "seconds": 7,
+      "wrong_or_dead_end_taps": 1
+     },
+     {
+      "task": "T2 Tuesday, 30 min, hob + one pan, no microwave: choose and cook a meal",
+      "success": "yes",
+      "taps": 7,
+      "seconds": 45,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T3 Out-of-date yogurt warning on recipe",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 13,
+      "wrong_or_dead_end_taps": 0
+     },
+     {
+      "task": "T4 Add a pot of natural yogurt",
+      "success": "yes",
+      "taps": 2,
+      "seconds": 7,
+      "wrong_or_dead_end_taps": 0
+     }
+    ],
+    "notes": [
+     {
+      "task": "T1",
+      "observation": "Read both items and days-left correctly at once, then tapped the Spinach card; nothing happened (logged dead-end tap).",
+      "quote": "Let me tap spinach to see if it gives more detail.",
+      "interpretation": "Use first cards look tappable to this participant. Not a task failure, but an affordance mismatch (card is not tappable)."
+     },
+     {
+      "task": "T2",
+      "observation": "Went straight from the equipment chip to the filter, unticked Microwave, and got a 2-meal list in 45 s with no wrong taps.",
+      "quote": "Good, the count dropped from 3 to 2, so the filter works.",
+      "interpretation": "The live count on the button gave feedback; the F2 fix works. The app, not the person, did the filtering."
+     },
+     {
+      "task": "T2",
+      "observation": "On the Done screen the participant questioned how the savings number is calculated, but did not stop.",
+      "quote": "I wonder how 'about' is worked out, but fine.",
+      "interpretation": "For an honesty-minded user the 'about 1,200 HUF' figure lacks a visible basis. Minor trust gap, not a blocker."
+     },
+     {
+      "task": "T3",
+      "observation": "Understood the red warning, chose Cook without yogurt, and noticed the Done screen excluded yogurt from the savings (700 HUF).",
+      "quote": "It says... the savings of 700 HUF do not count the yogurt. I like that, it is honest.",
+      "interpretation": "F1 fix lands: warning and Done screen are consistent, and the honest-numbers value is visible to this participant."
+     },
+     {
+      "task": "T4",
+      "observation": "Added in 2 taps. Noted the date came from a barcode database, not the pot, and that Use first afterwards still showed yogurt dated 19 Nov.",
+      "quote": "I cannot tell if it is the old pot or the new one.",
+      "interpretation": "The toast and count (F3 fix) give confidence, but the Use first list does not distinguish two yogurts, which caps certainty at 4."
+     },
+     {
+      "task": "T2",
+      "observation": "After turning microwave off, the home chip still reads 'Microwave + pan'.",
+      "quote": "the home chip still reads 'Microwave + pan' after I turned the microwave off.",
+      "interpretation": "State change is not reflected in the home summary, so it looks stale and could mislead on later visits."
+     }
+    ],
+    "new_problems": [
+     "Home equipment chip still reads 'Microwave + pan' after microwave was turned off (stale state label).",
+     "Use first list shows a yogurt dated 19 Nov after adding a new pot (use-by 21 Nov); old and new pots are not distinguishable, which reduces certainty to 4/5.",
+     "Barcode-derived use-by date (21 Nov) is not clearly marked as 'from database, check your pot'; participant had to infer this, only the Edit date link hints at it.",
+     "Use first cards look tappable but do nothing (dead-end tap in T1).",
+     "Savings figure ('about 1,200 HUF') has no visible explanation of how it is calculated."
+    ],
+    "sus_score": 85
+   }
+  }
+ ],
+ "compare": {
+  "table": [
+   {
+    "criterion": "C1 (F1): after T3 says the yogurt is unsafe AND says the app records it as thrown away / not used, and notices no contradiction on the Done screen",
+    "round1": "1 / 4 (at best: 4 of 4 said the yogurt was unsafe, but the record was wrong for 4 of 4 and 3 of 4 noticed the Done screen contradicting the warning)",
+    "round2": "4 / 4 (P5, P6, P7, P8 all said unsafe + thrown away + not counted in savings; none noticed a contradiction)",
+    "change": "improved",
+    "strength": "4 simulated people per round, different people each round; indicative only. Evidence is think-aloud plus log path 03b_error -> 05b_done_without -> 01a2_after_without"
+   },
+   {
+    "criterion": "C2 (F2): in T2 switches the microwave off in the app (01c2_microwave_off) and reaches the meal list without the microwave meal (02c_meals_no_microwave)",
+    "round1": "0 / 4 (8 dead taps; all 4 filtered by eye)",
+    "round2": "4 / 4 (all four tapped the 'Microwave + pan' chip, unticked Microwave, and saw 'Show meals (2)'; 0 wrong taps)",
+    "change": "improved",
+    "strength": "4 simulated people; indicative. Log confirms the path for all 4. Caveat: all 4 had to guess the chip was tappable, and a simulated participant who knows the goal may find it more easily than a real user"
+   },
+   {
+    "criterion": "C3 (F3): after T4 rates certainty that the yogurt is saved as 4 or 5 and names the confirmation message or the updated count as the reason",
+    "round1": "0 / 4 (none fully sure; P3 believed the add was not done)",
+    "round2": "4 / 4 (ratings 4, 5, 4, 4; all named the toast and/or the 12 -> 13 count)",
+    "change": "improved",
+    "strength": "4 simulated people; indicative. Only 1 of 4 gave a 5. The other 3 lost a point because the old 19 Nov yogurt was still shown or the new pot was not visible"
+   },
+   {
+    "criterion": "C4 (F5): in T1 names spinach and 1 day left (or Tue 18 Nov) and reports no trouble reading small text",
+    "round1": "3 / 4 (the older adult needed glasses and doubted the days-left figure)",
+    "round2": "4 / 4 (all four read it off Home, 3 of 4 with 0 taps; no legibility complaint in T1)",
+    "change": "improved",
+    "strength": "4 simulated people; indicative. T1 times (7-9 s) are upper bounds taken from the gap between task starts, not measured. P7 (older adult) still found the recipe step text 'a bit small' in T2"
+   },
+   {
+    "criterion": "T2 main-task success: reaches Tonight after cooking a spinach meal that fits hob + one pan",
+    "round1": "4 / 4 (only by workaround: participants filtered by eye after dead taps)",
+    "round2": "4 / 4 (no workaround: 7 taps, 42-45 s, 0 wrong taps for every participant)",
+    "change": "no change in success count; the path improved (no workaround, no dead taps)",
+    "strength": "4 simulated people; indicative. All 4 skipped the cooking steps with 'I have finished cooking', and all chose 'No leftovers'"
+   }
+  ],
+  "observation": "All participants in both rounds were AI-simulated, not real users. Round 2 used 4 new simulated participants (P5 student, P6 couple/family, P7 older adult aged 68, P8 eco-minded), not the round-1 people. In round 2 all 4 met C1, C2, C3, C4 and T2. In round 1 the counts were C1 1/4 at best, C2 0/4, C3 0/4, C4 3/4 and T2 4/4 by workaround.\n- T2: all 4 took 7 taps and 42-45 s with 0 wrong taps. Round 1 had 8 dead taps on the microwave.\n- T3: all 4 took 2 taps and 12-17 s.\n- T4: all 4 took 2 taps and 7-14 s.\n- T1: 3 people used 0 taps. P8 made 1 dead tap on the Spinach card.\n- C3 certainty ratings were 4, 5, 4, 4. The 3 people who gave 4 said why: the old yogurt (19 Nov) was still in Use first, or they could not see the new pot.\n- All 4 said the hardest moment was the equipment chip (P8 also named the yogurt add). 4 of 4 said they had to guess the 'Microwave + pan' chip was tappable. 3 of 4 (P5, P7, P8) noticed it went back to 'Microwave + pan' after the meal or after the change.\n- P7 said the recipe step text was 'a bit small but I can read it'. P7 also felt the app 'decided for me' when it threw the yogurt away by itself.\n- SUS in round 2 was 80, 85, 67.5 and 85, mean 79.4. Round 1 was 77.5, 75, 52.5 and 80, mean 71.25, so the mean went up by 8.1 points. The lowest score in both rounds came from the older-adult participant.",
+  "conclusion": "In the examined situation the fixes for F1, F2, F3 and F5 probably work. The warning and the Done screen now agree. The app does the microwave filtering instead of the person. The toast and the count change give enough confidence that the item was saved. Use first is readable at a glance.\n\nMain remaining risk: how people find the equipment control. Every participant reached the filter only by guessing that the chip was tappable. Real users who do not know a filter exists may well not find it, which would put C2 back to round-1 levels. Also, the app does not keep the equipment choice after a meal.\n\nT4 certainty is probably capped at 4 because the old and new yogurt both show and cannot be told apart, not because the confirmation is weak.\n\nThese results are indicative only. They come from different simulated people in each round, a clickable prototype and a controlled script. They are not evidence about real users.",
+  "not_changed_or_worse": [
+   "T2 success count: still 4 / 4, as in round 1. It improved in quality (no workaround) but not in count.",
+   "Equipment entry point: discoverability is still weak. 4 of 4 guessed the chip was tappable, and all 4 named it as the hardest moment (P8 named it together with the yogurt add). F2 is fixed once the screen is open, but not how people get there.",
+   "Equipment chip state: it shows 'Microwave + pan' again after the participant set 'no microwave' (P5, P7, P8). The fix added a control whose state is not shown later, so for a persistent condition this is a regression in trust.",
+   "Certainty is still below the maximum: 3 of 4 rated 4 rather than 5. Certainty still rests on a short-lived toast and a count, not on the list itself.",
+   "Older-adult legibility is only partly fixed. T1 was fine, but P7 still found the recipe step text small.",
+   "The older-adult participant again gave the lowest SUS (67.5 in round 2, 52.5 in round 1), although these are different people."
+  ],
+  "new_problems": [
+   "The equipment chip goes back to 'Microwave + pan' after a meal or after the change, so a persistent condition such as a broken microwave is forgotten and the app states something false again (P5, P7, P8).",
+   "After the new natural yogurt (use-by 21 Nov) is added, the old yogurt entry (19 Nov) stays in Use first. The two pots cannot be told apart and the new one is not visible, which caused doubt and cost the 5 rating (P5, P7, P8).",
+   "The barcode-database use-by date (21 Nov) is pre-filled and accepted in one tap, and it is not marked 'from database, check your pot'. For careful users this is a food-safety risk (P7, P8).",
+   "The app throws away the past-date yogurt with no confirm step or choice. The older adult felt it 'decided for me' (P7). 'Cook without yogurt' was chosen because it was easiest, not by comparing it with other options such as using the new pot (P5).",
+   "Use first cards look tappable but do nothing (P8 made a dead tap in T1).",
+   "The savings figure ('about 1,200 HUF') does not show how it is calculated, which creates a small trust gap for users who want honest numbers (P8).",
+   "After 'Add to my food' nothing invites the user to check the item in My food (P5)."
+  ],
+  "limitations": [
+   "Simulated participants: all 8 people (P1-P8) are AI-simulated, so think-aloud, SUS and certainty ratings may overstate ease and do not replace real users.",
+   "Small sample: 4 per round, so one person changes a count by 25 percentage points.",
+   "Different participants per round: round 1 and round 2 used different people, so the change mixes the fix effect with differences between people.",
+   "Prototype not live: clickable prototype. 'I have finished cooking' skipped the 5-step cooking screen for all 4, and the scan in T4 was pre-recognised.",
+   "Controlled situation: a scripted scenario (Tuesday, 30 min, broken or in-use microwave) with goals given, which helps people find controls such as the chip.",
+   "Edge cases untested: the leftover flow (all chose 'No leftovers'), a wrong scan match, editing the date against the lid, and repeat visits with a persistent equipment setting.",
+   "One screen size: tested at one phone size only, so text size was not checked on smaller screens or with larger system fonts.",
+   "T1 timing has no end event in the log, so 7-9 s is an upper-bound gap estimate."
+  ],
+  "sus": "Round 2 SUS (AI-simulated): P5 80, P6 85, P7 67.5, P8 85. Mean 79.4 (317.5 / 4). Round 1 mean was 71.25 (77.5, 75, 52.5, 80), so the mean went up by about 8 points. These are different simulated people in each round, so the change is indicative only.",
+  "next_steps": [
+   "1 (highest priority): Uncertainty: would real users find the equipment control at all, given that all 4 simulated people had to guess the chip was tappable? Make it a clear button (for example a 'Change' label or a button-style chip), keep the chosen equipment until the user changes it, and show the current state on Home. Then retest C2 with first-time users, measuring whether they find it unprompted and how many wrong taps they make. Reason: this is the only route to the F2 fix inside the main task T2. If real users miss it, C2 falls back to 0 / 4 and the stale chip keeps showing false information.",
+   "2: Uncertainty: which yogurt will the app suggest, the old pot or the new one? 3 of 4 rated certainty 4 for this reason. Show the new item in Use first, and handle the old past-date pot clearly (mark it as replaced, or ask whether to remove it). Label a database date as 'check against the pot'. Then re-measure C3, aiming for 5 of 5. Reason: this is a food-safety question and the main reason certainty stayed below the maximum.",
+   "3: Uncertainty: do these simulated results hold for real people, especially older adults? Run a confirmation round with real participants that includes at least one older adult. Cover the steps not tested in round 2: step-by-step cooking text size, the leftover flow, a real scan with a date check, and whether automatic disposal should ask first. Reason: all current evidence comes from simulated people. P7's comments on small recipe text and on the app deciding for them point to risks the script did not test."
+  ]
+ }
+}

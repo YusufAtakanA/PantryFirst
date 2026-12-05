@@ -1,0 +1,224 @@
+[
+ {
+  "reviewer": "C1 (simulated classmate, computer science background, first time seeing the project)",
+  "main_claim_in_my_words": "People throw food away because they forget they have it, not because they lack recipes, so PantryFirst puts the food that runs out soonest at the top and suggests a meal that fits the time and pans you have tonight. Testing then showed the app has to show its guesses openly and let you change them.",
+  "story_from_titles_only": "People throw away food because they forget it. Nobody keeps a food list for more than a few days, so adding food has to be almost effortless. So the app shows what to use first and offers at most 3 meals that need nothing extra. One screen answers \"what do I use tonight\", in 3 taps. In the first test the app said one thing and saved another. Each fix changed what the app shows at the moment you decide. In round 2 every fix met its target. Writing \"Change\" on the chip mostly worked, but nobody knew the choice was saved. Demo. Next: say the setting is saved and test with real people. The strongest evidence is the before/after retest, and the weakest is that every participant was simulated. The titles tell a clear story on their own. One gap: slide 3 promises effortless adding (scanning), and no later title or slide ever comes back to it.",
+  "per_slide": [
+   {
+    "slide": 1,
+    "observation": "Clean opener, and the phone mockup shows the product right away. The main claim box packs three ideas into one sentence: the cause of waste, what the app does, and a test finding. The third part (\"assumptions must be visible and correctable\") means nothing to me yet at slide 1.",
+    "quote": "I understood the problem and the app straight away, but the last half-sentence about assumptions lost me because I hadn't seen any test yet.",
+    "suggestion": "Keep the claim to the first two sentences and save the line about visible, correctable assumptions as the payoff on slide 11 or 12."
+   },
+   {
+    "slide": 2,
+    "observation": "The numbers are confusing. \"26 of 126 sources\" is about 20%, the text next to it says \"323 notes\", and I couldn't tell which number counts what. In the UK study, 38% cooked too much and only 32% didn't use food in time, so 'cooked too much' is the bigger reason in your own source. That works against the title.",
+    "quote": "Your second number shows cooking too much beat forgetting, 38 to 32. That made me doubt the headline.",
+    "suggestion": "Use one clear number with its unit (e.g. \"top reason in X of Y studies\"). Either drop the 38% or address it directly, e.g. \"over-cooking is #2, and leftovers handling covers it\"."
+   },
+   {
+    "slide": 3,
+    "observation": "The title says \"every interviewee\", but the footnote says there were 4 AI-simulated people. The busy couple's quote is about forgetting things in a drawer, not about giving up on lists. \"A1\" and \"A3\" are codes I've never seen.",
+    "quote": "\"Every interviewee\" sounds big until I read the small print and see it was four simulated people.",
+    "suggestion": "Put \"4 simulated interviews\" in the title or a visible label, swap in a quote that is really about giving up on lists, and write out the assumptions in plain words instead of A1/A3."
+   },
+   {
+    "slide": 4,
+    "observation": "The title promises meals that \"need nothing extra\", but on the demo slide the chicken wrap says \"Missing: tortilla wraps\". The idea with 0 votes (scanning) is kept, and the barcode database that makes it work is only an \"imaginary\" assumption in tiny grey text. That's a big hidden dependency.",
+    "quote": "So the feature that makes adding food effortless depends on a database you're imagining. I'd want to hear that out loud, not in a footnote.",
+    "suggestion": "Say the barcode assumption out loud and put it in normal-size text. Either fix the demo meal or soften the title to \"mostly nothing extra\"."
+   },
+   {
+    "slide": 5,
+    "observation": "The numbered pins on the screen work well, and I could follow the home screen. The title says \"3 taps to a meal\", but the flow line has six steps and I couldn't count where the 3 taps are.",
+    "quote": "I liked the numbered pins. I just couldn't find the 3 taps you promise in the title.",
+    "suggestion": "Mark taps 1-2-3 on the flow line (or on the mockup), or change the title to match the flow you show."
+   },
+   {
+    "slide": 6,
+    "observation": "The big red numbers grab attention. \"8 taps\" is unclear: 8 taps total, per person, or by one person? \"0 of 4 were sure the food they added was saved\" has no screen next to it. \"1,200 HUF\" isn't explained for people who don't use forints. The SUS score is hidden in the footnote.",
+    "quote": "The yogurt quote is a great moment. But I didn't get what \"8 taps\" means. Is that one person tapping eight times?",
+    "suggestion": "Rewrite it as \"8 taps on a chip that does nothing, across 4 people\" and add a tiny screenshot of the add-food screen for the third finding."
+   },
+   {
+    "slide": 7,
+    "observation": "The before/after idea is strong, but six tiny phone screens on one slide are unreadable from the back of the room. D1-D3 labels come from a decision log I haven't seen. The rejected alternatives are buried in the footer.",
+    "quote": "I believe the fixes, but I honestly couldn't read the screens. I had to trust the captions.",
+    "suggestion": "Zoom in on the one area that changed in each pair (crop it), or split this into one fix per build step. Use plain names instead of D1/D2/D3."
+   },
+   {
+    "slide": 8,
+    "observation": "The clearest slide: criterion, round 1, round 2, with limits stated next to it. Small confusions: on slide 6, 3 of 4 noticed the yogurt problem, here round 1 is 1/4 (it fits, but I had to work it out). \"4-5 of 5\" in the third row is unexplained. A SUS change from 71 to 79 with 4 different simulated people each round doesn't mean much.",
+    "quote": "This is the slide that convinced me the fixes worked. I just wouldn't lean on the SUS number.",
+    "suggestion": "Explain \"4-5 of 5\" as \"rated 4 or 5 on a 5-point confidence scale\", and either drop the SUS row or label it \"indicative only, n=4\"."
+   },
+   {
+    "slide": 9,
+    "observation": "The title mixes a success (3 of 4) with a failure (nobody knew it was saved). Then \"4/4 predicted hob + one pan, but all 4 were guessing\" is hard to follow. \"Next round (D5)\" is jargon. The notes say the stopping rule wasn't met, but the slide doesn't say so.",
+    "quote": "I got lost here. If all four predicted it correctly, why is it a problem? Say out loud that they guessed right but couldn't tell from the screen.",
+    "suggestion": "Cut to one message, \"people find the chip but can't tell it remembers\", keep the 79-year-old quote, and add a line saying \"stopping rule not met, so round 4 is next\"."
+   },
+   {
+    "slide": 10,
+    "observation": "The demo story is concrete and easy to follow, and backup screenshots are smart. Screen 3 shows \"Missing: tortilla wraps\", which contradicts the slide 4 promise. 90 seconds is the longest slot in an already long talk.",
+    "quote": "The Tuesday-evening scenario made it click for me, more than any other slide.",
+    "suggestion": "Make sure the demo only shows meals that need nothing extra (or explain the wrap). Rehearse it so it stays under 90 seconds."
+   },
+   {
+    "slide": 11,
+    "observation": "\"Fix the leftovers default and the step jump\" and \"which yogurt pot\" refer to problems that were never shown in the talk, so they come out of nowhere.",
+    "quote": "What is the step jump? I didn't see that problem anywhere before.",
+    "suggestion": "Drop items the talk never introduced, or add one line of context to each (e.g. \"leftovers defaults to 1 portion\")."
+   },
+   {
+    "slide": 12,
+    "observation": "Honest reflection, and I liked that. But it's three paragraphs of small text to read out in 40 seconds. \"One agent was blocked by the safety filter\" is dropped in with no explanation.",
+    "quote": "I respect that you named your weakest evidence. I just couldn't read it all before you moved on.",
+    "suggestion": "Cut each row to one short line. Either explain the safety-filter incident in a few words or remove it."
+   }
+  ],
+  "not_understandable": [
+   "\"26 of 126 sources\" vs \"323 notes\" on slide 2: unclear what is being counted and why 26 of 126 counts as the \"top\" reason",
+   "Slide 2: the 38% 'cooked too much' figure is higher than the 32% 'forgot' figure, which seems to contradict the title",
+   "Codes used without explanation: A1/A3 (slide 3), D1-D3 and D5 (slides 7, 9), \"Insight 1\" (slide 4)",
+   "Slide 4: why an idea with 0 votes was kept \"by the matrix\", and what \"Card sort (3)\" means",
+   "Slide 6: what \"8 taps\" counts (total, per person, one person)",
+   "Slide 6: where the \"unsafe yogurt\" warning came from, since no earlier screen shows a safety warning",
+   "Slide 8: \"4-5 of 5\" in the saved-food criterion",
+   "Slide 9: \"predicted correctly but all were guessing\" needs explaining out loud",
+   "Slide 11: \"leftovers default\", \"step jump\" and \"which yogurt pot\" were never introduced",
+   "Slide 12: \"one agent was blocked by the safety filter\"",
+   "HUF currency (slide 6, slide 7) is not explained"
+  ],
+  "claims_without_visible_evidence": [
+   "Slide 1: \"Everyone has a fridge; few people have a plan for it\": no source",
+   "Slide 2: forgetting is \"the top reason\": the numbers shown don't make the ranking visible, and the 38% figure argues against it",
+   "Slide 3: \"Every interviewee gave up on food lists within days\": based on 4 AI-simulated people, and not every quote shown is about lists",
+   "Slide 4: scanning while unpacking makes adding effortless: it relies on an imaginary barcode database, and the add-food/scan flow is never shown or tested",
+   "Slide 4/10: \"meals that need nothing extra\": the demo shows a meal with a missing ingredient",
+   "Slide 5: \"3 taps to a meal\": taps are not marked anywhere",
+   "Slide 5: \"all text pairs >= 4.5:1 (WCAG AA)\": no contrast check shown",
+   "Slide 6/7: \"About 1,200 / 700 HUF of food saved\": no explanation of how it was calculated",
+   "Slide 8: SUS 71 to 79: n=4, different simulated people each round, no spread shown",
+   "Slide 12: \"measured with tap logs, not opinions\": the participants were AI agents, so the tap logs are simulated too"
+  ],
+  "too_much_text": [
+   2,
+   4,
+   6,
+   7,
+   12
+  ],
+  "timing_estimate_minutes": 11.5,
+  "strongest_slide": "Slide 8 (Result table): one clear before/after comparison against criteria set in advance, with the limits stated right next to it. It is the only slide where I could check the claim myself at a glance. The speaker notes add up to 10.5 minutes (630 s) before any slips or demo hiccups, so the talk is already at the top of the 5-10 minute limit and will likely run over. Cutting slide 7 down or shortening the demo would bring it back under."
+ },
+ {
+  "reviewer": "C2 - business programme classmate (simulated peer reviewer), first time seeing the project",
+  "main_claim_in_my_words": "People throw food away mostly because they forget what's in the fridge, not because they don't know what to cook. So PantryFirst puts the food that's about to go off at the top and suggests a meal that fits tonight's time and pans, and the tests showed the app has to show you what it's assuming so you can fix it.",
+  "story_from_titles_only": "Titles only: people bin food because they forget it, not because they lack recipes -> nobody keeps food lists going, so adding food has to be almost effortless -> so the app shows what to use first and offers at most 3 meals that need nothing extra -> one screen, one button, 3 taps to a meal -> but in testing 'the app said one thing and recorded another' -> each fix changes what you see when you decide -> in round 2 every fix worked -> the 'Change' chip mostly worked, but nobody knew the choice was saved -> demo: Tuesday evening with only the hob and one pan -> next: say the setting is saved and test with real people -> strongest evidence is the before/after retest, weakest is that everyone was simulated. Problem, idea, test, fix, result, next step: the titles alone tell a story I can follow. The weak spots are slide 6 ('said one thing and recorded another': what thing?) and slide 7 ('moment of decision' is abstract). Without the body text those two don't say what went wrong.",
+  "per_slide": [
+   {
+    "slide": 1,
+    "observation": "The spinach and yogurt story hooks you right away, and the main claim box is clear. The last half-sentence of the claim ('assumptions must be visible and correctable') only makes sense once you've seen the whole talk.",
+    "quote": "I got the bin story straight away, everyone has a sad half-yogurt. But on the first slide I didn't know what 'the app's assumptions' meant.",
+    "suggestion": "Say the last part in plain words, e.g. 'and testing showed people need to see and change what the app thinks they have (time, pans)'."
+   },
+   {
+    "slide": 2,
+    "observation": "The big numbers grab attention, but I couldn't connect them. '26 of 126 sources' sits next to '323 notes', and I can't tell if 26/126 really makes it the top reason. Also, in the UK study, 38% 'cooked too much' is higher than 32% 'did not use in time'. That seems to cut against the title.",
+    "quote": "Wait, 38% cooked too much and only 32% forgot? Doesn't that make portion size the bigger problem?",
+    "suggestion": "Show a simple ranked bar of reasons so 'forgot it' is visibly number one, and drop either '126 sources' or '323 notes' so there's only one count to follow."
+   },
+   {
+    "slide": 3,
+    "observation": "The four quotes are memorable. But the title says 'every interviewee gave up on food lists' and only two quotes are clearly about lists. 'A1' and 'A3' are code names I've never been told about. The small print says these were four AI personas, which makes 'every interviewee' sound bigger than it is.",
+    "quote": "I liked the quotes, but 'out of sight, out of mind' isn't about giving up on a list, and I had no idea what A1 and A3 were.",
+    "suggestion": "Write the assumptions out in full ('We assumed people don't know what to cook: wrong 4/4') and put 'AI-simulated' next to the 4 in the title area, not in the footnote."
+   },
+   {
+    "slide": 4,
+    "observation": "Lots of process words (dots, matrix, Insight 1, card sort) and idea numbers that jump 4, 1, 7. The scanning idea got zero votes but was kept, and that needs saying out loud. The 'imaginary barcode database' is a huge assumption hidden in grey small print.",
+    "quote": "Why is Idea 7 on the slide if nobody voted for it? And the app only works because of a magic barcode database? That's in tiny print.",
+    "suggestion": "Cut the vote counts and idea numbers. Show three plain cards: 'Use-first list', 'Max 3 meals', 'Scan while unpacking (kept because nobody keeps lists)'. Give the barcode assumption its own visible line."
+   },
+   {
+    "slide": 5,
+    "observation": "The numbered pins on the phone screen are easy to follow. The title promises '3 taps to a meal', but the flow line under it has 5-6 steps. The grey box ('11 components with variants', 'Light / Dark tokens', 'WCAG AA') is jargon to a business student.",
+    "quote": "I counted more than 3 steps in your flow line. And I don't know what tokens or WCAG are.",
+    "suggestion": "Either show the 3 taps (tap 1, 2, 3 under the phone) or change the title, and replace the jargon line with 'readable in light and dark mode, passes accessibility contrast checks'."
+   },
+   {
+    "slide": 6,
+    "observation": "The big red numbers work well. But the title is vague, and I never learned why the yogurt was 'unsafe' (past its date?). The SUS 71 at the bottom isn't explained. The phone screenshots are too small to read.",
+    "quote": "'Wait, it says I used yogurt' is a great quote, but I didn't get why the yogurt was unsafe in the first place.",
+    "suggestion": "Give the title the actual bugs: 'The app said the yogurt was used and the Microwave button did nothing'. Add one line: 'the yogurt was past its use-by date, so the app told them to throw it out'."
+   },
+   {
+    "slide": 7,
+    "observation": "Three before/after pairs side by side. The phones are so small that I couldn't see the difference from the back of the room. D1/D2/D3 are code names, and 'alert fatigue' needs explaining.",
+    "quote": "I believe you that something changed, but honestly the before and after phones looked the same to me.",
+    "suggestion": "Zoom into just the changed part of each screen (crop or circle it), or show one fix per slide. Change 'alert fatigue' to 'people click through too many pop-ups'."
+   },
+   {
+    "slide": 8,
+    "observation": "Clearest slide in the deck: one table, round 1 vs round 2, green numbers, and an honest limits box. Only 'SUS mean' and 'Sure... (4-5 of 5)' aren't explained.",
+    "quote": "This is the one I'd remember. I could see what broke and that it got fixed.",
+    "suggestion": "Add a tiny note: 'SUS = standard ease-of-use score out of 100; 68 is average' and '4-5 on a 5-point confidence scale'."
+   },
+   {
+    "slide": 9,
+    "observation": "Confusing. '4/4 found the control' sits next to '0 -> 3/4 knew the chip is tappable', which sounds like a contradiction. '4/4 predicted correctly but were guessing' is hard to follow. 'D5' and 'round 3' come out of nowhere, and the stopping rule is only in your notes. The 79-year-old quote is great.",
+    "quote": "How did all 4 find the button if only 3 knew you could tap it? I got lost here.",
+    "suggestion": "Lead with the quote and one number ('3 of 4 now see it's a button; 0 of 4 knew their choice was remembered'). Drop the third stat or explain it in your voice."
+   },
+   {
+    "slide": 10,
+    "observation": "The demo is concrete and easy to follow with the numbered captions. But screen 3 shows the chicken wrap with 'Missing: tortilla wraps', which breaks the 'meals that need nothing extra' promise from slide 4.",
+    "quote": "Nice demo, but the second meal needs tortilla wraps. Didn't you say nothing extra to buy?",
+    "suggestion": "Either show only 'nothing to buy' meals, or say out loud that missing-item meals are shown second on purpose and update slide 4's title."
+   },
+   {
+    "slide": 11,
+    "observation": "Tidy three columns. Some items point to things I never saw: 'the leftovers default', 'the step jump', and 'which yogurt pot'.",
+    "quote": "What's the step jump? And the yogurt pot question went over my head.",
+    "suggestion": "Only list next steps the audience has already seen, or add three words of context to each (e.g. 'leftovers counter starts at 1 instead of 0')."
+   },
+   {
+    "slide": 12,
+    "observation": "Honest reflection, and the title is a strong one-line summary. The body is a wall of text, and 'one agent was blocked by the safety filter' is unexplained and a bit alarming.",
+    "quote": "I respect that you named your weakest evidence. But I stopped reading the paragraphs and just listened to you.",
+    "suggestion": "Turn each paragraph into one short line and either explain the safety-filter remark or drop it."
+   }
+  ],
+  "not_understandable": [
+   "Slide 2: how '26 of 126 sources' and '323 notes' relate, and why forgetting is the top reason when 'cooked too much' (38%) is higher than 'not used in time' (32%)",
+   "Slide 3: what 'A1' and 'A3' mean",
+   "Slide 4: dot voting, 'matrix', 'Insight 1', the idea numbering (4, 1, 7), and why an idea with 0 dots was kept",
+   "Slide 5: 'tokens', 'components with variants', 'WCAG AA'",
+   "Slide 6: why the yogurt was 'unsafe'; what SUS 71 means; 'HUF'",
+   "Slide 7: what actually changed between the before and after phones (too small to see); 'alert fatigue'",
+   "Slide 9: '4/4 found the control' vs '0 -> 3/4 knew it is tappable'; 'D5'; what 'predicted... but were guessing' means",
+   "Slide 11: 'the step jump', 'leftovers default', 'which yogurt pot'",
+   "Slide 12: 'one agent was blocked by the safety filter'"
+  ],
+  "claims_without_visible_evidence": [
+   "Slide 2: 'forgot it' is the TOP reason. No ranking of other reasons is shown, and the UK study number on the same slide points the other way (38% cooked too much)",
+   "Slide 3: 'Every interviewee gave up on food lists within days', based on 4 AI personas, and not every quote is about lists",
+   "Slide 4: an imaginary barcode database that knows every product's shelf life. The whole scanning idea depends on it",
+   "Slide 4: the card sort tabs 'match participants' own groups'. No card sort result is shown",
+   "Slide 5: '3 taps to a meal'. The flow line shows more steps",
+   "Slide 5: 'all text pairs >= 4.5:1'. No check is shown",
+   "Slide 6: 'About 1,200 HUF of food saved'. No basis for the number",
+   "Slide 10 vs Slide 4: 'meals that need nothing extra', but the demo shows a meal with 'Missing: tortilla wraps'",
+   "Slide 12: 'measured with tap logs, not opinions', but the testers were AI agents, so the evidence is still simulated"
+  ],
+  "too_much_text": [
+   2,
+   4,
+   9,
+   12
+  ],
+  "timing_estimate_minutes": 11,
+  "strongest_slide": "Slide 8 (Result table): one simple round 1 vs round 2 table where you can see each problem get fixed, plus an honest 'Limits' box. It's the one slide a stranger could understand without the speaker. (Speaker notes add up to 630 s = 10.5 min before transitions and a live demo that could run long, so it's over the 8-10 min target. Trimming slides 4 and 9 would bring it back in.)"
+ }
+]

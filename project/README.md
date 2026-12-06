@@ -21,7 +21,7 @@ PantryFirst helps everyone choose practical meals by combining the ingredients t
 
 ## GitHub Projects
 
-- [PROJECT]({{GITHUB_PROJECT_URL}})
+- [PantryFirst project board](https://github.com/users/YusufAtakanA/projects/3)
 - The board shows the **Todo → In progress → Done** status of specific tasks and is also accessible to the instructor.
 
 ## Additional Documents
